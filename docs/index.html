@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,10 +45,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c4e0323c8faf7b4c2880d32ab432fe3f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4f7dba3e96185192026571ade570bf14.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -85,7 +88,7 @@ ul.task-list li input[type="checkbox"] {
     const options = {
       valueNames: ['listing-title','listing-date','listing-description','listing-image','listing-categories','listing-destaque',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-date","listing-description","listing-categories","listing-author","listing-image","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-execute","listing-lang"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-date","listing-description","listing-categories","listing-author","listing-image","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-execute","listing-lang","listing-resources"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -132,7 +135,7 @@ ul.task-list li input[type="checkbox"] {
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -234,15 +237,15 @@ Núcleo de pesquisa aplicada e consultoria
 <div class="col-lg-6">
 <!-- Gerado pelo listing `destaque-home` (_destaque.ejs): artigo com `destaque: true` ou, na falta, o mais recente. -->
 <div id="listing-destaque-home" class="quarto-listing quarto-listing-container-custom">
-<a class="mapa-featured" href="./artigos/2026-08-pe-de-meia-evasao/index.html">
+<a class="mapa-featured" href="./artigos/2026-11-ideb-margem-de-erro/index.html">
   <div class="mapa-eyebrow mapa-eyebrow-muted">Em destaque</div>
-  <img src="./artigos/2026-08-pe-de-meia-evasao/cover.png" alt="Gráfico principal do artigo: A frequência no ensino médio deu um salto em 2025: quanto disso é Pé-de-Meia?" loading="eager">
+  <img src="./artigos/2026-11-ideb-margem-de-erro/cover.png" alt="Gráfico principal do artigo: O Ideb da escola subiu. Melhorou mesmo?" loading="eager">
   
-  <div class="mapa-eyebrow">PNAD · Educação · Ensino Médio</div>
+  <div class="mapa-eyebrow">Ideb · Educação · Saeb</div>
   
-  <h2>A frequência no ensino médio deu um salto em 2025: quanto disso é Pé-de-Meia?</h2>
-  <p>A frequência líquida no ensino médio saltou em 2025 e o motivo financeiro da evasão despencou. Seis recortes da PNAD Contínua mostram o que mudou de trajetória depois do Pé-de-Meia.</p>
-  <small>29 de agosto de 2026</small>
+  <h2>O Ideb da escola subiu. Melhorou mesmo?</h2>
+  <p>O Ideb de cada escola é uma estimativa com margem de erro. Nos resultados de 2025, a maior parte das altas entre 2023 e 2025 cabe dentro dessa margem. Uma ferramenta permite checar, município a município, quais escolas mudaram de fato.</p>
+  <small>15 de novembro de 2026</small>
 </a>
 <div class="listing-no-matching d-none">Sem itens correspondentes</div>
 </div>
@@ -301,7 +304,38 @@ Comunicação que separa com clareza o que os dados mostram do que ainda é hip�
 <h2 data-anchor-id="publicações-recentes">Publicações recentes</h2>
 <div id="listing-artigos-recentes" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="UE5BRCUyQ0VkdWNhJUMzJUE3JUMzJUEzbyUyQ0Vuc2lubyUyME0lQzMlQTlkaW8lMkNQJUMzJUE5LWRlLU1laWElMkNKdXZlbnR1ZGUlMkNBdmFsaWElQzMlQTclQzMlQTNvJTIwZGUlMjBQb2wlQzMlQUR0aWNhcw==" data-listing-date-sort="1787972400000" data-listing-file-modified-sort="1788114406875" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="23" data-listing-word-count-sort="4541">
+<div class="g-col-1" data-index="0" data-categories="SWRlYiUyQ0VkdWNhJUMzJUE3JUMzJUEzbyUyQ1NhZWIlMkNBdmFsaWElQzMlQTclQzMlQTNvJTIwRWR1Y2FjaW9uYWwlMkNNYXJnZW0lMjBkZSUyMEVycm8=" data-listing-date-sort="1794711600000" data-listing-file-modified-sort="1794787665932" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="20" data-listing-word-count-sort="3914">
+<a href="./artigos/2026-11-ideb-margem-de-erro/index.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./artigos/2026-11-ideb-margem-de-erro/cover.png" class="thumbnail-image card-img" style="height: 180px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+O Ideb da escola subiu. Melhorou mesmo?
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('SWRlYg=='); return false;">Ideb</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RWR1Y2ElQzMlQTclQzMlQTNv'); return false;">Educação</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('U2FlYg=='); return false;">Saeb</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QXZhbGlhJUMzJUE3JUMzJUEzbyUyMEVkdWNhY2lvbmFs'); return false;">Avaliação Educacional</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('TWFyZ2VtJTIwZGUlMjBFcnJv'); return false;">Margem de Erro</div>
+
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+15 de novembro de 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="UE5BRCUyQ0VkdWNhJUMzJUE3JUMzJUEzbyUyQ0Vuc2lubyUyME0lQzMlQTlkaW8lMkNQJUMzJUE5LWRlLU1laWElMkNKdXZlbnR1ZGUlMkNBdmFsaWElQzMlQTclQzMlQTNvJTIwZGUlMjBQb2wlQzMlQUR0aWNhcw==" data-listing-date-sort="1787972400000" data-listing-file-modified-sort="1788114406875" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="23" data-listing-word-count-sort="4547">
 <a href="./artigos/2026-08-pe-de-meia-evasao/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -334,7 +368,7 @@ A frequência no ensino médio deu um salto em 2025: quanto disso é Pé-de-Meia
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="UkFJUyUyQ1JhJUMzJUE3YSUyQ0VzY29sYXJpZGFkZSUyQ01lcmNhZG8lMjBkZSUyMFRyYWJhbGhvJTJDRGVzaWd1YWxkYWRl" data-listing-date-sort="1784948400000" data-listing-file-modified-sort="1784937030813" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2131">
+<div class="g-col-1" data-index="2" data-categories="UkFJUyUyQ1JhJUMzJUE3YSUyQ0VzY29sYXJpZGFkZSUyQ01lcmNhZG8lMjBkZSUyMFRyYWJhbGhvJTJDRGVzaWd1YWxkYWRl" data-listing-date-sort="1784948400000" data-listing-file-modified-sort="1784937030813" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2131">
 <a href="./artigos/2026-07-raca-escolaridade-salario/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top"><img loading='lazy' src="artigos\2026-07-raca-escolaridade-salario\index_files\figure-html\unnamed-chunk-2-1.png" style="height: 180px;"  class="thumbnail-image card-img"/></p>
@@ -363,7 +397,7 @@ O diploma abre a porta, mas não fecha o hiato racial
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="RWR1Y2ElQzMlQTclQzMlQTNvJTIwSW5mYW50aWwlMkNTYSVDMyVCQWRlJTJDSW5mZXIlQzMlQUFuY2lhJTIwQ2F1c2FsJTJDU0lTVkFOJTJDRGFkb3MlMjBQJUMzJUJBYmxpY29z" data-listing-date-sort="1782615600000" data-listing-file-modified-sort="1794074180738" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="15" data-listing-word-count-sort="2846">
+<div class="g-col-1" data-index="3" data-categories="RWR1Y2ElQzMlQTclQzMlQTNvJTIwSW5mYW50aWwlMkNTYSVDMyVCQWRlJTJDSW5mZXIlQzMlQUFuY2lhJTIwQ2F1c2FsJTJDU0lTVkFOJTJDRGFkb3MlMjBQJUMzJUJBYmxpY29z" data-listing-date-sort="1782615600000" data-listing-file-modified-sort="1794781378868" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="15" data-listing-word-count-sort="2848">
 <a href="./artigos/2026-06-creches-desnutricao/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -394,7 +428,7 @@ Abertura de novas creches municipais reduz a desnutrição infantil?
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="3" data-categories="aW5mbGElQzMlQTclQzMlQTNvJTJDYWxpbWVudG9zJTJDY2xpbWElMkNFbCUyME5pJUMzJUIxbyUyQ0lQQ0E=" data-listing-date-sort="1780974000000" data-listing-file-modified-sort="1782583737576" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1063">
+<div class="g-col-1" data-index="4" data-categories="aW5mbGElQzMlQTclQzMlQTNvJTJDYWxpbWVudG9zJTJDY2xpbWElMkNFbCUyME5pJUMzJUIxbyUyQ0lQQ0E=" data-listing-date-sort="1780974000000" data-listing-file-modified-sort="1782583737576" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1063">
 <a href="./artigos/2026-06-cenarios-el-nino-alimentos/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -425,7 +459,7 @@ Quanto o El Niño pode pressionar os alimentos em 2026?
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="4" data-categories="UE5BRCUyQ0JvbHNhJTIwRmFtJUMzJUFEbGlhJTJDUHJvdGUlQzMlQTclQzMlQTNvJTIwU29jaWFsJTJDUG9icmV6YQ==" data-listing-date-sort="1780196400000" data-listing-file-modified-sort="1780262407946" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2186">
+<div class="g-col-1" data-index="5" data-categories="UE5BRCUyQ0JvbHNhJTIwRmFtJUMzJUFEbGlhJTJDUHJvdGUlQzMlQTclQzMlQTNvJTIwU29jaWFsJTJDUG9icmV6YQ==" data-listing-date-sort="1780196400000" data-listing-file-modified-sort="1780262407946" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="11" data-listing-word-count-sort="2186">
 <a href="./artigos/2026-05-bolsa-familia-perfil/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top"><img loading='lazy' src="artigos\2026-05-bolsa-familia-perfil\index_files\figure-html\fig-faixa-etaria-1.png" style="height: 180px;"  class="thumbnail-image card-img"/></p>
@@ -447,31 +481,6 @@ Mais velho, mais sozinho, mais escolarizado: o novo beneficiário do Bolsa Famí
 <div class="card-attribution card-text-small end">
 <div class="listing-date">
 31 de maio de 2026
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="5" data-categories="U2FlYiUyQ0VkdWNhJUMzJUE3JUMzJUEzbyUyQ0Vuc2lubyUyME0lQzMlQTlkaW8=" data-listing-date-sort="1776740400000" data-listing-file-modified-sort="1780254340572" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="946">
-<a href="./artigos/2026-04-saeb-matematica-em/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top"><img loading='lazy' src="artigos\2026-04-saeb-matematica-em\index_files\figure-html\unnamed-chunk-2-1.png" style="height: 180px;"  class="thumbnail-image card-img"/></p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Desempenho no Saeb 2023: um retrato do ensino médio público
-</h5>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('U2FlYg=='); return false;">Saeb</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RWR1Y2ElQzMlQTclQzMlQTNv'); return false;">Educação</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RW5zaW5vJTIwTSVDMyVBOWRpbw=='); return false;">Ensino Médio</div>
-
-</div>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-21 de abril de 2026
 </div>
 </div>
 </div>
