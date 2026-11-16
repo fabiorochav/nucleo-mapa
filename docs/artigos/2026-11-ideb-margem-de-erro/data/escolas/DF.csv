@@ -1,0 +1,654 @@
+etapa,uf,co_municipio,municipio,id_escola,escola,rede,ideb_2019,ideb_2021,ideb_2023,ideb_2025
+Anos iniciais,DF,5300108,Brasília,53000854,CEF 01 DO PLANALTO,Estadual,4.7,,,5.5
+Anos iniciais,DF,5300108,Brasília,53001435,EC DA VILA DO RCG,Estadual,5,,6.7,5.9
+Anos iniciais,DF,5300108,Brasília,53001451,EC 102 SUL,Estadual,7,6.5,6.9,
+Anos iniciais,DF,5300108,Brasília,53001478,EC 106 NORTE,Estadual,7.4,7,7.4,6.6
+Anos iniciais,DF,5300108,Brasília,53001486,EC 108 SUL,Estadual,6.5,,6.9,7.1
+Anos iniciais,DF,5300108,Brasília,53001494,EC 111 SUL,Estadual,7.2,,6.3,6.9
+Anos iniciais,DF,5300108,Brasília,53001508,EC 113 NORTE,Estadual,7.6,7.4,7.1,7.7
+Anos iniciais,DF,5300108,Brasília,53001516,EC 114 SUL,Estadual,6.8,7,6.9,6.6
+Anos iniciais,DF,5300108,Brasília,53001524,EC 115 NORTE,Estadual,6.2,,7.3,7
+Anos iniciais,DF,5300108,Brasília,53001532,EC 204 SUL,Estadual,6.7,,7.1,6.7
+Anos iniciais,DF,5300108,Brasília,53001540,EC 206 SUL,Estadual,6.7,,6.5,6.9
+Anos iniciais,DF,5300108,Brasília,53001559,EC 209 SUL,Estadual,6.5,6.1,6.4,6.2
+Anos iniciais,DF,5300108,Brasília,53001575,EC 302 NORTE,Estadual,7.3,7.1,6.7,7.1
+Anos iniciais,DF,5300108,Brasília,53001583,EC 304 NORTE,Estadual,7,7,7.5,7.7
+Anos iniciais,DF,5300108,Brasília,53001591,EC 304 SUL,Estadual,7.1,,7.2,
+Anos iniciais,DF,5300108,Brasília,53001605,EC 305 SUL,Estadual,7.7,6.8,6.4,7
+Anos iniciais,DF,5300108,Brasília,53001613,CEF 306 NORTE,Estadual,7.1,6.2,7.2,7.5
+Anos iniciais,DF,5300108,Brasília,53001621,EC 308 SUL,Estadual,7.2,7.1,7.3,6.9
+Anos iniciais,DF,5300108,Brasília,53001630,EC 312 NORTE,Estadual,6.4,6.7,6.1,6.5
+Anos iniciais,DF,5300108,Brasília,53001648,EC 314 SUL,Estadual,7.3,6.9,6.9,
+Anos iniciais,DF,5300108,Brasília,53001672,EC 316 SUL,Estadual,7,6.6,6.8,6.4
+Anos iniciais,DF,5300108,Brasília,53001680,EC 403 NORTE,Estadual,6.2,6,6.6,6.6
+Anos iniciais,DF,5300108,Brasília,53001699,EC 405 NORTE,Estadual,6.5,6.4,6.7,7.1
+Anos iniciais,DF,5300108,Brasília,53001710,EC 407 NORTE,Estadual,6.6,,6.6,6.6
+Anos iniciais,DF,5300108,Brasília,53001737,EC 410 SUL,Estadual,6.5,6.6,6.8,6.1
+Anos iniciais,DF,5300108,Brasília,53001745,EC 411 NORTE,Estadual,6.3,,,6.6
+Anos iniciais,DF,5300108,Brasília,53001753,EC 413 SUL,Estadual,7.4,6.5,7.1,6.6
+Anos iniciais,DF,5300108,Brasília,53001761,EC 415 NORTE,Estadual,6.8,6.5,7.2,7.1
+Anos iniciais,DF,5300108,Brasília,53001770,EC 416 SUL,Estadual,6.2,6.4,,6.7
+Anos iniciais,DF,5300108,Brasília,53001788,EC 708 NORTE,Estadual,5.8,6,5.7,6.8
+Anos iniciais,DF,5300108,Brasília,53001800,EC DO SMU,Estadual,6.8,6.7,6.5,
+Anos iniciais,DF,5300108,Brasília,53001818,EC GRANJA DO TORTO,Estadual,7.1,7,7.1,6.4
+Anos iniciais,DF,5300108,Brasília,53002458,CAIC CARLOS CASTELLO BRANCO,Estadual,5.7,,6,6.8
+Anos iniciais,DF,5300108,Brasília,53002466,CEF PONTE ALTA DO BAIXO,Estadual,,4.8,4.7,6
+Anos iniciais,DF,5300108,Brasília,53002474,CED GESNER TEIXEIRA,Estadual,5.6,,6,5.3
+Anos iniciais,DF,5300108,Brasília,53002520,EC 29 DO GAMA,Estadual,5.9,5.8,5.5,6.1
+Anos iniciais,DF,5300108,Brasília,53002610,CED 06 DO GAMA,Estadual,6.3,,5.9,6.1
+Anos iniciais,DF,5300108,Brasília,53002814,EC 01 DO GAMA,Estadual,7,6.6,6.5,6.9
+Anos iniciais,DF,5300108,Brasília,53002822,EC 02 DO GAMA,Estadual,6.3,5.5,6.2,6.2
+Anos iniciais,DF,5300108,Brasília,53002830,EC 03 DO GAMA,Estadual,6.3,5.8,6.3,5.9
+Anos iniciais,DF,5300108,Brasília,53002857,EC 06 DO GAMA,Estadual,6.3,5.9,6.8,6.8
+Anos iniciais,DF,5300108,Brasília,53002865,EC 07 DO GAMA,Estadual,5.7,6,5.7,5.6
+Anos iniciais,DF,5300108,Brasília,53002873,EC 09 DO GAMA,Estadual,5.9,,5.8,5.9
+Anos iniciais,DF,5300108,Brasília,53002881,EC 10 DO GAMA,Estadual,6,5.3,5.9,6.2
+Anos iniciais,DF,5300108,Brasília,53002890,EC 12 DO GAMA,Estadual,5.9,,6.1,5.7
+Anos iniciais,DF,5300108,Brasília,53002911,EC 14 DO GAMA,Estadual,6,5.5,5.6,5.5
+Anos iniciais,DF,5300108,Brasília,53002920,EC 15 DO GAMA,Estadual,6,6,5.9,6
+Anos iniciais,DF,5300108,Brasília,53002938,EC 16 DO GAMA,Estadual,6.1,6.3,5.5,5.7
+Anos iniciais,DF,5300108,Brasília,53002946,EC 17 DO GAMA,Estadual,6,5.5,5.8,6.1
+Anos iniciais,DF,5300108,Brasília,53002954,EC 18 DO GAMA,Estadual,5.7,6,5.8,6.1
+Anos iniciais,DF,5300108,Brasília,53002962,EC 19 DO GAMA,Estadual,6.3,5.4,6,6
+Anos iniciais,DF,5300108,Brasília,53002989,EC 21 DO GAMA,Estadual,6.6,6.4,6.5,6.7
+Anos iniciais,DF,5300108,Brasília,53002997,EC 22 DO GAMA,Estadual,6.3,6.5,6.8,6.7
+Anos iniciais,DF,5300108,Brasília,53003020,EC 28 GAMA,Estadual,6.1,5.5,6.3,6.1
+Anos iniciais,DF,5300108,Brasília,53003047,CED ENGENHO DAS LAJES,Estadual,,4.5,5.1,5
+Anos iniciais,DF,5300108,Brasília,53003055,EC PONTE ALTA DE CIMA,Estadual,5,5.3,5.5,5.5
+Anos iniciais,DF,5300108,Brasília,53003063,CEF PONTE ALTA NORTE,Estadual,6.1,5.2,4.5,6.1
+Anos iniciais,DF,5300108,Brasília,53003381,CAIC PROF WALTER JOSE DE MOURA,Estadual,5.9,5.7,5.5,5.6
+Anos iniciais,DF,5300108,Brasília,53004027,EC 01 DE TAGUATINGA,Estadual,6.3,6.5,7.1,6.5
+Anos iniciais,DF,5300108,Brasília,53004035,EC 06 DE TAGUATINGA,Estadual,6.2,6.3,6.8,6.4
+Anos iniciais,DF,5300108,Brasília,53004043,EC 08 DE TAGUATINGA,Estadual,6.4,5.7,6,6.2
+Anos iniciais,DF,5300108,Brasília,53004051,EC 10 DE TAGUATINGA,Estadual,6.5,6.4,6.6,6.1
+Anos iniciais,DF,5300108,Brasília,53004060,EC 11 DE TAGUATINGA,Estadual,6,6.4,5.9,6.1
+Anos iniciais,DF,5300108,Brasília,53004078,EC 12 DE TAGUATINGA,Estadual,6.3,5.8,6.5,6.8
+Anos iniciais,DF,5300108,Brasília,53004086,EC 13 DE TAGUATINGA,Estadual,6.5,6.5,6,6.3
+Anos iniciais,DF,5300108,Brasília,53004094,EC 15 DE TAGUATINGA,Estadual,6.5,6.5,6.2,6.7
+Anos iniciais,DF,5300108,Brasília,53004108,EC 16 DE TAGUATINGA,Estadual,6.6,6,6.2,5.5
+Anos iniciais,DF,5300108,Brasília,53004116,EC 17 DE TAGUATINGA,Estadual,7.1,7.2,6.9,6.8
+Anos iniciais,DF,5300108,Brasília,53004124,EC 18 DE TAGUATINGA,Estadual,6.4,6.4,6.2,
+Anos iniciais,DF,5300108,Brasília,53004132,EC 19 DE TAGUATINGA,Estadual,7,,7.3,6.9
+Anos iniciais,DF,5300108,Brasília,53004140,EBLP DE TAGUATINGA,Estadual,5.6,,,
+Anos iniciais,DF,5300108,Brasília,53004175,EC 27 DE TAGUATINGA,Estadual,6,6.7,6.4,6.3
+Anos iniciais,DF,5300108,Brasília,53004191,EC 29 DE TAGUATINGA,Estadual,6.6,6.7,6.5,6.2
+Anos iniciais,DF,5300108,Brasília,53004213,EC 39 DE TAGUATINGA,Estadual,7.9,7.1,6.8,7
+Anos iniciais,DF,5300108,Brasília,53004230,EC 41 DE TAGUATINGA,Estadual,6.7,6.5,6,6.7
+Anos iniciais,DF,5300108,Brasília,53004248,EC 42 DE TAGUATINGA,Estadual,7,6.5,6.2,6.4
+Anos iniciais,DF,5300108,Brasília,53004264,EC 45 DE TAGUATINGA,Estadual,5.8,5.9,6.7,5.9
+Anos iniciais,DF,5300108,Brasília,53004272,EC 46 DE TAGUATINGA,Estadual,6.8,,6.4,6.2
+Anos iniciais,DF,5300108,Brasília,53004299,EC 55 DE TAGUATINGA,Estadual,6.8,,6.2,
+Anos iniciais,DF,5300108,Brasília,53004310,EC 50 DE TAGUATINGA,Estadual,6.5,6.8,6.5,6.5
+Anos iniciais,DF,5300108,Brasília,53004337,EC 52 DE TAGUATINGA,Estadual,6.4,6,6.5,6.4
+Anos iniciais,DF,5300108,Brasília,53004345,EC 53 DE TAGUATINGA,Estadual,6.5,5.4,6,6.2
+Anos iniciais,DF,5300108,Brasília,53004353,EC 55 DE CEILANDIA,Estadual,6.1,5.5,5.7,6.6
+Anos iniciais,DF,5300108,Brasília,53004361,EC ARNIQUEIRA,Estadual,6.6,6.5,6.2,6.9
+Anos iniciais,DF,5300108,Brasília,53004370,EC COLONIA AGRICOLA VICENTE PIRES,Estadual,6.7,6.3,5.9,6.2
+Anos iniciais,DF,5300108,Brasília,53004396,EC 54 DE TAGUATINGA,Estadual,6.5,6.2,6.2,6
+Anos iniciais,DF,5300108,Brasília,53004973,CAIC PROF BENEDITO CARLOS DE OLIVEIRA,Estadual,6.5,6,6.8,6.6
+Anos iniciais,DF,5300108,Brasília,53005007,CED VENDINHA,Estadual,5.5,4.4,5.1,5.6
+Anos iniciais,DF,5300108,Brasília,53005074,EC 01 DE BRAZLANDIA,Estadual,6,6.2,6.3,6.4
+Anos iniciais,DF,5300108,Brasília,53005082,EC 03 DE BRAZLANDIA,Estadual,6.4,6.1,6.2,6.6
+Anos iniciais,DF,5300108,Brasília,53005090,CEF 02 DE BRAZLANDIA,Estadual,5.9,6.6,5.8,6.1
+Anos iniciais,DF,5300108,Brasília,53005104,EC 05 DE BRAZLANDIA,Estadual,6.1,5.3,6,5.8
+Anos iniciais,DF,5300108,Brasília,53005112,EC 06 DE BRAZLANDIA,Estadual,6.2,5.6,6.4,5.9
+Anos iniciais,DF,5300108,Brasília,53005120,EC 07 DE BRAZLANDIA,Estadual,6.6,6.5,6,5.8
+Anos iniciais,DF,5300108,Brasília,53005139,EC 08 DE BRAZLANDIA,Estadual,7,6.3,6.5,6.2
+Anos iniciais,DF,5300108,Brasília,53005147,EC ALMECEGAS,Estadual,,5,5.6,6.3
+Anos iniciais,DF,5300108,Brasília,53005155,EC BUCANHAO,Estadual,5,5.6,4.8,5.9
+Anos iniciais,DF,5300108,Brasília,53005163,EC CHAPADINHA,Estadual,5.7,,5.4,
+Anos iniciais,DF,5300108,Brasília,53005180,EC INCRA 06,Estadual,,5.6,4.6,6.5
+Anos iniciais,DF,5300108,Brasília,53005198,CEF INCRA 07,Estadual,5.8,6.2,5.8,5.1
+Anos iniciais,DF,5300108,Brasília,53005201,EC MARIA DA TORRE,Estadual,5.4,5.1,5.3,5
+Anos iniciais,DF,5300108,Brasília,53005210,CED IRMA MARIA REGINA VELANES REGIS,Estadual,4.8,4.8,4.7,5.9
+Anos iniciais,DF,5300108,Brasília,53005309,CAIC JULIA KUBITSCHEK DE OLIVEIRA,Estadual,5.9,5.9,5.6,
+Anos iniciais,DF,5300108,Brasília,53005368,CEF 04 DE SOBRADINHO,Estadual,5.8,,5.5,5.8
+Anos iniciais,DF,5300108,Brasília,53005384,EC 15 DE SOBRADINHO,Estadual,6.3,5.8,6.3,6.3
+Anos iniciais,DF,5300108,Brasília,53005406,CEF QUEIMA LENCOL,Estadual,5.2,5.7,5.5,4.5
+Anos iniciais,DF,5300108,Brasília,53005627,EC 01 DE SOBRADINHO,Estadual,6.8,6.8,6.7,7.1
+Anos iniciais,DF,5300108,Brasília,53005635,EC 05 DE SOBRADINHO,Estadual,6.6,5.8,5.8,5.8
+Anos iniciais,DF,5300108,Brasília,53005651,EC 10 DE SOBRADINHO,Estadual,5.2,5.4,4.8,5.2
+Anos iniciais,DF,5300108,Brasília,53005660,EC 11 DE SOBRADINHO,Estadual,7.2,6.9,7,6.5
+Anos iniciais,DF,5300108,Brasília,53005678,EC 12 DE SOBRADINHO,Estadual,6.6,6.1,5.9,5.8
+Anos iniciais,DF,5300108,Brasília,53005686,EC 13 DE SOBRADINHO,Estadual,5.5,5.7,5.8,
+Anos iniciais,DF,5300108,Brasília,53005694,EC BOA VISTA,Estadual,5.9,,5.4,6.8
+Anos iniciais,DF,5300108,Brasília,53005708,EC CATINGUEIRO,Estadual,5.7,,,5.4
+Anos iniciais,DF,5300108,Brasília,53005716,EC CORA CORALINA,Estadual,6.5,6,6.3,6.1
+Anos iniciais,DF,5300108,Brasília,53005740,CED PROF CARLOS RAMOS MOTA,Estadual,5.5,5.4,5.3,5.5
+Anos iniciais,DF,5300108,Brasília,53005759,EC MORRO DO SANSAO,Estadual,5.7,,5.1,5.9
+Anos iniciais,DF,5300108,Brasília,53005767,EC RIBEIRAO,Estadual,,,,5.3
+Anos iniciais,DF,5300108,Brasília,53005775,EC RUA DO MATO,Estadual,6.4,6.7,5.8,6
+Anos iniciais,DF,5300108,Brasília,53005783,EC SANTA HELENA,Estadual,7.1,7,6.7,6.3
+Anos iniciais,DF,5300108,Brasília,53005791,EC SITIO DAS ARAUCARIAS,Estadual,5.5,,5,4.9
+Anos iniciais,DF,5300108,Brasília,53005805,EC SONHEM DE CIMA,Estadual,,5.1,,6.5
+Anos iniciais,DF,5300108,Brasília,53005953,CAIC ASSIS CHATEAUBRIAND,Estadual,5.5,5.5,5.3,4.8
+Anos iniciais,DF,5300108,Brasília,53005970,CEF JUSCELINO KUBITSCHEK,Estadual,5.6,6.1,5.6,5.5
+Anos iniciais,DF,5300108,Brasília,53005988,CED PIPIRIPAU II,Estadual,5.3,4.7,5.7,5.1
+Anos iniciais,DF,5300108,Brasília,53006003,CEF 02 DE PLANALTINA,Estadual,6,6.2,5.9,6.1
+Anos iniciais,DF,5300108,Brasília,53006011,EC MESTRE DARMAS,Estadual,5.4,5.1,5.7,5.4
+Anos iniciais,DF,5300108,Brasília,53006020,CEF RIO PRETO,Estadual,5.4,4.6,5.4,6
+Anos iniciais,DF,5300108,Brasília,53006038,CEF SAO JOSE,Estadual,5.7,5.6,5.9,5.2
+Anos iniciais,DF,5300108,Brasília,53006046,CED TAQUARA,Estadual,6.4,4.8,5.5,5.6
+Anos iniciais,DF,5300108,Brasília,53006054,CED VARZEAS,Estadual,5.1,5.3,4.9,5.1
+Anos iniciais,DF,5300108,Brasília,53006186,EC 01 DE PLANALTINA,Estadual,6.1,,5.5,5.6
+Anos iniciais,DF,5300108,Brasília,53006194,EC 03 DE PLANALTINA,Estadual,5.8,6.4,5.9,6.2
+Anos iniciais,DF,5300108,Brasília,53006216,EC 05 DE PLANALTINA,Estadual,5.8,5,5.4,5.6
+Anos iniciais,DF,5300108,Brasília,53006224,EC 06 DE PLANALTINA,Estadual,5.6,5.7,5.5,5.5
+Anos iniciais,DF,5300108,Brasília,53006232,EC 07 DE PLANALTINA,Estadual,5,5,4.7,5.2
+Anos iniciais,DF,5300108,Brasília,53006259,EC 09 DE PLANALTINA,Estadual,6.3,,6.4,5.4
+Anos iniciais,DF,5300108,Brasília,53006267,EC 10 DE PLANALTINA,Estadual,5.7,5.7,5.6,
+Anos iniciais,DF,5300108,Brasília,53006291,EC 13 DE PLANALTINA,Estadual,5.6,5.5,5.1,5.8
+Anos iniciais,DF,5300108,Brasília,53006305,EC 14 DE PLANALTINA,Estadual,6,5.2,,5.1
+Anos iniciais,DF,5300108,Brasília,53006313,EC ALTA-MIR,Estadual,5.9,,4.5,5.6
+Anos iniciais,DF,5300108,Brasília,53006321,EC APRODARMAS,Estadual,5.7,5.3,5.3,6
+Anos iniciais,DF,5300108,Brasília,53006356,EC BROCHADO DA ROCHA,Estadual,,,5.7,5.8
+Anos iniciais,DF,5300108,Brasília,53006364,CEF CERAMICAS REUNIDAS DOM BOSCO,Estadual,,6,5,5.5
+Anos iniciais,DF,5300108,Brasília,53006372,EC COPERBRAS,Estadual,,5.1,5.1,5.6
+Anos iniciais,DF,5300108,Brasília,53006380,EC CORREGO DO MEIO,Estadual,4.3,,5.2,5.5
+Anos iniciais,DF,5300108,Brasília,53006410,EC ESTANCIA DE PLANALTINA,Estadual,5.8,,5.3,5.6
+Anos iniciais,DF,5300108,Brasília,53006429,EC ETA 44,Estadual,5,5.5,5.5,
+Anos iniciais,DF,5300108,Brasília,53006437,EC JARDIM DOS IPES,Estadual,,,6.1,5.7
+Anos iniciais,DF,5300108,Brasília,53006461,EC MONJOLO,Estadual,6.3,5.6,6.3,5.3
+Anos iniciais,DF,5300108,Brasília,53006488,EC NUCLEO RURAL CORREGO DO ATOLEIRO,Estadual,5.5,5,5.1,
+Anos iniciais,DF,5300108,Brasília,53006518,EC PARANA,Estadual,5.9,5.8,5.6,5.9
+Anos iniciais,DF,5300108,Brasília,53006526,EC PEDRA FUNDAMENTAL,Estadual,,,4.7,
+Anos iniciais,DF,5300108,Brasília,53006550,EC SANTOS DUMONT,Estadual,5.4,5.6,5.8,
+Anos iniciais,DF,5300108,Brasília,53006712,CAIC SANTA PAULINA,Estadual,5.5,,5.3,5.4
+Anos iniciais,DF,5300108,Brasília,53006747,EC 01 DO PARANOA,Estadual,5.2,5.4,4.6,
+Anos iniciais,DF,5300108,Brasília,53006755,EC 02 DO PARANOA,Estadual,6.2,5.8,5.9,6
+Anos iniciais,DF,5300108,Brasília,53006763,EC 03 DO PARANOA,Estadual,6.2,5.8,5.5,5.7
+Anos iniciais,DF,5300108,Brasília,53006771,EC 04 DO PARANOA,Estadual,5.4,,5.4,5.3
+Anos iniciais,DF,5300108,Brasília,53006780,EC 05 DO PARANOA,Estadual,6.1,5.5,6.1,5.9
+Anos iniciais,DF,5300108,Brasília,53006798,EC ALTO INTERLAGOS,Estadual,6.5,5.3,6.4,7.3
+Anos iniciais,DF,5300108,Brasília,53006801,EC BOQUEIRAO,Estadual,5.9,,,
+Anos iniciais,DF,5300108,Brasília,53006828,EC CAFE SEM TROCO,Estadual,6.7,5.9,5.9,5.9
+Anos iniciais,DF,5300108,Brasília,53006836,EC CAPAO SECO,Estadual,5.8,6,5.3,5.8
+Anos iniciais,DF,5300108,Brasília,53006844,EC CARIRU,Estadual,6.1,5,5.7,5.2
+Anos iniciais,DF,5300108,Brasília,53006852,EC ITAPETI,Estadual,5.3,,5.7,5.3
+Anos iniciais,DF,5300108,Brasília,53006860,CEF JARDIM II,Estadual,6.6,5.6,6,
+Anos iniciais,DF,5300108,Brasília,53006879,EC LAMARAO,Estadual,6.1,6,5.8,5.6
+Anos iniciais,DF,5300108,Brasília,53006887,EC NATUREZA,Estadual,5.4,6.2,6,6.4
+Anos iniciais,DF,5300108,Brasília,53006895,EC QUEBRADA DOS NERIS,Estadual,6,,5.2,5.5
+Anos iniciais,DF,5300108,Brasília,53006917,EC SOBRADINHO DOS MELOS,Estadual,5.9,5.3,5.2,5.7
+Anos iniciais,DF,5300108,Brasília,53006968,CED AGROURBANO IPE RIACHO FUNDO,Estadual,7.1,6.6,6.9,6
+Anos iniciais,DF,5300108,Brasília,53006976,CEF TELEBRASILIA,Estadual,6.4,5.6,5.2,5.7
+Anos iniciais,DF,5300108,Brasília,53006992,EC AGROVILA II,Estadual,6.4,6.3,5.7,6.5
+Anos iniciais,DF,5300108,Brasília,53007000,EC IPE,Estadual,6.9,7.2,7.1,6.9
+Anos iniciais,DF,5300108,Brasília,53007018,EC KANEGAE,Estadual,6.7,5.9,6.7,
+Anos iniciais,DF,5300108,Brasília,53007026,EC VERDE DO RIACHO FUNDO I,Estadual,6.9,6.4,6.3,6.3
+Anos iniciais,DF,5300108,Brasília,53007034,CAIC JUSCELINO KUBITSCHEK,Estadual,6.2,5.8,5.8,6.4
+Anos iniciais,DF,5300108,Brasília,53007069,CEF METROPOLITANA,Estadual,6,6.2,,
+Anos iniciais,DF,5300108,Brasília,53007123,EC 03 DO NUCLEO BANDEIRANTE,Estadual,6.9,6.3,6,6.1
+Anos iniciais,DF,5300108,Brasília,53007131,EC 04 DO NUCLEO BANDEIRANTE,Estadual,6.7,6.6,6.5,6.6
+Anos iniciais,DF,5300108,Brasília,53007140,EC 05 DO NUCLEO BANDEIRANTE,Estadual,7,6.8,6.9,7.3
+Anos iniciais,DF,5300108,Brasília,53007255,CAIC BERNARDO SAYAO,Estadual,5.4,5.5,5.3,5.5
+Anos iniciais,DF,5300108,Brasília,53007263,CAIC PROF ANISIO TEIXEIRA,Estadual,6.3,6.6,6.5,5.8
+Anos iniciais,DF,5300108,Brasília,53007450,CEF PROF MARIA DO ROSARIO GONDIM DA SILVA,Estadual,5.6,6,5.5,5.8
+Anos iniciais,DF,5300108,Brasília,53007646,EC 01 DE CEILANDIA,Estadual,6.7,,6.5,6.3
+Anos iniciais,DF,5300108,Brasília,53007654,EC 02 DE CEILANDIA,Estadual,6.7,,5.7,5.7
+Anos iniciais,DF,5300108,Brasília,53007662,EC 03 DE CEILANDIA,Estadual,6.3,5.9,6.3,5.8
+Anos iniciais,DF,5300108,Brasília,53007670,EC 06 DE CEILANDIA,Estadual,6.2,5.9,6.2,5.7
+Anos iniciais,DF,5300108,Brasília,53007697,EC 08 DE CEILANDIA,Estadual,6,5.7,5.2,5.6
+Anos iniciais,DF,5300108,Brasília,53007700,EC 10 DE CEILANDIA,Estadual,6.3,6.4,7.4,6.4
+Anos iniciais,DF,5300108,Brasília,53007719,EC 11 DE CEILANDIA,Estadual,6,5.8,,5.6
+Anos iniciais,DF,5300108,Brasília,53007727,EC 12 DE CEILANDIA,Estadual,6.2,5.8,6.2,5.7
+Anos iniciais,DF,5300108,Brasília,53007735,EC 13 DE CEILANDIA,Estadual,6.4,,5.8,6.7
+Anos iniciais,DF,5300108,Brasília,53007743,EC 15 DE CEILANDIA,Estadual,7.3,,7.3,7.2
+Anos iniciais,DF,5300108,Brasília,53007751,EC 16 DE CEILANDIA,Estadual,6.3,6.4,6.1,6.4
+Anos iniciais,DF,5300108,Brasília,53007760,EC 17 DE CEILANDIA,Estadual,6.4,6.6,6.9,6.3
+Anos iniciais,DF,5300108,Brasília,53007778,EC 18 DE CEILANDIA,Estadual,5.9,5.6,6.2,6
+Anos iniciais,DF,5300108,Brasília,53007786,EC 19 DE CEILANDIA,Estadual,6.2,6.3,6.3,5.7
+Anos iniciais,DF,5300108,Brasília,53007794,EC 20 DE CEILANDIA,Estadual,6.1,6.4,6.2,6.1
+Anos iniciais,DF,5300108,Brasília,53007808,EC 21 DE CEILANDIA,Estadual,6.9,7.3,7,7.4
+Anos iniciais,DF,5300108,Brasília,53007816,EC 22 DE CEILANDIA,Estadual,5.7,5.6,6.5,6.2
+Anos iniciais,DF,5300108,Brasília,53007824,EC 24 DE CEILANDIA,Estadual,6.8,6.2,6.3,6.6
+Anos iniciais,DF,5300108,Brasília,53007832,EC 25 DE CEILANDIA,Estadual,6.4,6.3,5.8,6.7
+Anos iniciais,DF,5300108,Brasília,53007840,EC 26 DE CEILANDIA,Estadual,6,5.5,5.5,5.1
+Anos iniciais,DF,5300108,Brasília,53007859,EC 27 DE CEILANDIA,Estadual,5.8,5.5,5.2,5.8
+Anos iniciais,DF,5300108,Brasília,53007867,EC 28 DE CEILANDIA,Estadual,5.6,5.9,6.4,5.9
+Anos iniciais,DF,5300108,Brasília,53007875,EC 29 DE CEILANDIA,Estadual,6.4,5.7,6.1,6.5
+Anos iniciais,DF,5300108,Brasília,53007891,EC 33 DE CEILANDIA,Estadual,6.3,6.5,6.3,5.8
+Anos iniciais,DF,5300108,Brasília,53007905,EC 34 DE CEILANDIA,Estadual,6.5,6.3,6.1,5.7
+Anos iniciais,DF,5300108,Brasília,53007913,EC 36 DE CEILANDIA,Estadual,6.3,6,5.7,5.8
+Anos iniciais,DF,5300108,Brasília,53007930,EC 38 DE CEILANDIA,Estadual,6.3,5.9,5.3,6
+Anos iniciais,DF,5300108,Brasília,53007948,EC 39 DE CEILANDIA,Estadual,6,6,5.7,5.3
+Anos iniciais,DF,5300108,Brasília,53007956,EC 40 DE CEILANDIA,Estadual,5.8,5.3,5.5,5.7
+Anos iniciais,DF,5300108,Brasília,53007964,EC 43 DE CEILANDIA,Estadual,6.3,6.1,6.2,6.5
+Anos iniciais,DF,5300108,Brasília,53007980,EC 45 DE CEILANDIA,Estadual,6.5,6.7,6.7,6.7
+Anos iniciais,DF,5300108,Brasília,53007999,EC 46 DE CEILANDIA,Estadual,6.1,6,6.5,5.8
+Anos iniciais,DF,5300108,Brasília,53008006,EC 47 DE CEILANDIA,Estadual,6.4,5.5,5.3,6.1
+Anos iniciais,DF,5300108,Brasília,53008014,EC 48 DE CEILANDIA,Estadual,6.5,6.2,6,6
+Anos iniciais,DF,5300108,Brasília,53008022,EC 50 DE CEILANDIA,Estadual,5.8,5.5,5.8,5.4
+Anos iniciais,DF,5300108,Brasília,53008030,EC 52 DE CEILANDIA,Estadual,5.9,6.3,6.3,6.4
+Anos iniciais,DF,5300108,Brasília,53008057,EC 56 DE CEILANDIA,Estadual,6.1,6.3,5.6,5.5
+Anos iniciais,DF,5300108,Brasília,53008073,EC 59 DE CEILANDIA,Estadual,5.1,5.7,5.6,5.9
+Anos iniciais,DF,5300108,Brasília,53008090,EC 61 DE CEILANDIA,Estadual,6.3,5.9,5.5,6
+Anos iniciais,DF,5300108,Brasília,53008103,EC 62 DE CEILANDIA,Estadual,5.9,6,5.6,
+Anos iniciais,DF,5300108,Brasília,53008111,CEF BOA ESPERANCA,Estadual,5.4,,5.9,5.4
+Anos iniciais,DF,5300108,Brasília,53008120,EC CORREGO DAS CORUJAS,Estadual,,4.2,6,5.9
+Anos iniciais,DF,5300108,Brasília,53008138,EC DO SETOR P NORTE,Estadual,6,5.6,5.3,5
+Anos iniciais,DF,5300108,Brasília,53008146,CED INCRA 09,Estadual,5,6,5.4,5.4
+Anos iniciais,DF,5300108,Brasília,53008162,EC LAJES DA JIBOIA,Estadual,5.9,5.7,,6
+Anos iniciais,DF,5300108,Brasília,53008170,EC 64 DE CEILANDIA,Estadual,6.5,6.3,6.3,6.2
+Anos iniciais,DF,5300108,Brasília,53008332,EC 31 DE CEILANDIA,Estadual,6.9,6.4,6.7,7.1
+Anos iniciais,DF,5300108,Brasília,53008340,EC 35 DE CEILANDIA,Estadual,6,5.8,5.9,5.5
+Anos iniciais,DF,5300108,Brasília,53008413,CEF 05 DO GUARA,Estadual,6.4,5.9,6,5.6
+Anos iniciais,DF,5300108,Brasília,53008561,EC 01 DO GUARA,Estadual,5.9,5.8,6.9,6.4
+Anos iniciais,DF,5300108,Brasília,53008570,EC 02 DO GUARA,Estadual,6.1,5.5,6,6.2
+Anos iniciais,DF,5300108,Brasília,53008588,EC 03 DO GUARA,Estadual,5.9,,6.1,5.9
+Anos iniciais,DF,5300108,Brasília,53008596,EC 05 DO GUARA,Estadual,6.7,6.7,6.9,7.2
+Anos iniciais,DF,5300108,Brasília,53008600,EC 06 DO GUARA,Estadual,5.9,5.8,6.1,6.4
+Anos iniciais,DF,5300108,Brasília,53008626,EC DO SRIA,Estadual,5.8,,5.2,5.7
+Anos iniciais,DF,5300108,Brasília,53008774,CEF 01 DO CRUZEIRO,Estadual,5.9,6.3,6.8,5.9
+Anos iniciais,DF,5300108,Brasília,53008820,EC 04 DO CRUZEIRO,Estadual,7,6.4,6.8,6.8
+Anos iniciais,DF,5300108,Brasília,53008839,EC 05 DO CRUZEIRO,Estadual,6.1,,7.4,7.4
+Anos iniciais,DF,5300108,Brasília,53008847,EC 06 DO CRUZEIRO,Estadual,5.9,,6.5,7.3
+Anos iniciais,DF,5300108,Brasília,53008855,EC 08 DO CRUZEIRO,Estadual,6.7,6,6,6.2
+Anos iniciais,DF,5300108,Brasília,53008944,CAIC AYRTON SENNA,Estadual,5.7,5.9,5.3,4.9
+Anos iniciais,DF,5300108,Brasília,53008952,CAIC HELENA REIS,Estadual,5.6,5.8,5.6,5.7
+Anos iniciais,DF,5300108,Brasília,53008979,CED MYRIAM ERVILHA,Estadual,,,,5.1
+Anos iniciais,DF,5300108,Brasília,53009053,EC 108 DE SAMAMBAIA,Estadual,6.2,6.1,6.2,5.9
+Anos iniciais,DF,5300108,Brasília,53009061,EC 111 DE SAMAMBAIA,Estadual,6.3,6.3,5.9,6.1
+Anos iniciais,DF,5300108,Brasília,53009088,EC 121 DE SAMAMBAIA,Estadual,5.5,5.5,5.3,5.9
+Anos iniciais,DF,5300108,Brasília,53009096,EC 303 DE SAMAMBAIA,Estadual,5.7,,5.7,5.5
+Anos iniciais,DF,5300108,Brasília,53009118,EC 317 DE SAMAMBAIA,Estadual,6.1,,5.2,5.7
+Anos iniciais,DF,5300108,Brasília,53009126,EC 318 DE SAMAMBAIA,Estadual,6.2,6.2,6.6,6.7
+Anos iniciais,DF,5300108,Brasília,53009134,EC 325 DE SAMAMBAIA,Estadual,6.3,5.4,6.4,6
+Anos iniciais,DF,5300108,Brasília,53009142,EC 403 DE SAMAMBAIA,Estadual,6.5,5.9,5.9,6.2
+Anos iniciais,DF,5300108,Brasília,53009169,EC 410 DE SAMAMBAIA,Estadual,6.7,6.2,6.2,6.6
+Anos iniciais,DF,5300108,Brasília,53009185,EC 415 DE SAMAMBAIA,Estadual,5.3,5.5,6,5.7
+Anos iniciais,DF,5300108,Brasília,53009193,EC 419 DE SAMAMBAIA,Estadual,5.8,5.5,5.3,6.2
+Anos iniciais,DF,5300108,Brasília,53009207,EC 425 DE SAMAMBAIA,Estadual,5.4,5.1,5.4,5.5
+Anos iniciais,DF,5300108,Brasília,53009215,EC 431 DE SAMAMBAIA,Estadual,5.9,5.5,5.6,6.2
+Anos iniciais,DF,5300108,Brasília,53009223,EC 501 DE SAMAMBAIA,Estadual,6.1,5.8,5.8,6
+Anos iniciais,DF,5300108,Brasília,53009240,EC 511 DE SAMAMBAIA,Estadual,5.7,5.8,5.3,5.7
+Anos iniciais,DF,5300108,Brasília,53009258,EC 614 DE SAMAMBAIA,Estadual,6.8,6.7,6.7,6.2
+Anos iniciais,DF,5300108,Brasília,53009266,EC GUARIROBA,Estadual,5.9,5.2,5.5,5.1
+Anos iniciais,DF,5300108,Brasília,53009320,EC 01 DA CANDANGOLANDIA,Estadual,6.4,6,6.1,6.3
+Anos iniciais,DF,5300108,Brasília,53009339,EC 02 DA CANDANGOLANDIA,Estadual,6.3,5.6,6.2,6.6
+Anos iniciais,DF,5300108,Brasília,53009347,CEF TAMANDUA,Estadual,6.4,5.6,5.2,5.1
+Anos iniciais,DF,5300108,Brasília,53009363,CEF 115 DO RECANTO DAS EMAS,Estadual,5.7,5.6,6,5.9
+Anos iniciais,DF,5300108,Brasília,53009380,CED CASA GRANDE,Estadual,5.6,4.6,5.5,5.3
+Anos iniciais,DF,5300108,Brasília,53009398,EC CORREGO BARREIRO,Estadual,,,,5.8
+Anos iniciais,DF,5300108,Brasília,53009401,EC 102 DO RECANTO DAS EMAS,Estadual,6.4,6.6,6.7,6.8
+Anos iniciais,DF,5300108,Brasília,53009436,CEF 01 DO VARJAO,Estadual,5.3,5.3,5.8,6.3
+Anos iniciais,DF,5300108,Brasília,53009444,EC OLHOS DAGUA,Estadual,5.9,5.4,5.4,6.1
+Anos iniciais,DF,5300108,Brasília,53009460,CED VARGEM BONITA,Estadual,5.9,5.3,5.3,5.8
+Anos iniciais,DF,5300108,Brasília,53009525,EC 01 SHI-SUL,Estadual,,,6.4,5.3
+Anos iniciais,DF,5300108,Brasília,53009533,EC JARDIM BOTANICO,Estadual,6.8,6.8,6.7,6.8
+Anos iniciais,DF,5300108,Brasília,53009649,CAIC ALBERT SABIN,Estadual,6.1,5.2,6.1,5.4
+Anos iniciais,DF,5300108,Brasília,53009657,CAIC SANTA MARIA,Estadual,5.9,5.3,5.7,6.1
+Anos iniciais,DF,5300108,Brasília,53009665,CEF 308 DE SANTA MARIA,Estadual,5.4,5.3,5.3,5.4
+Anos iniciais,DF,5300108,Brasília,53009673,EC 206 DE SANTA MARIA,Estadual,6.2,6.1,5.9,6.5
+Anos iniciais,DF,5300108,Brasília,53009681,EC 116 DE SANTA MARIA,Estadual,6.5,6,6.4,6.2
+Anos iniciais,DF,5300108,Brasília,53009703,EC 203 DE SANTA MARIA,Estadual,6,5.9,5.8,6.4
+Anos iniciais,DF,5300108,Brasília,53009711,CEF SARGENTO LIMA,Estadual,6.9,6.6,7.5,6.7
+Anos iniciais,DF,5300108,Brasília,53009720,CAIC UNESCO,Estadual,5.5,5.8,5.5,5.8
+Anos iniciais,DF,5300108,Brasília,53009746,CEF NOVA BETANIA,Estadual,5.7,,5.4,5.3
+Anos iniciais,DF,5300108,Brasília,53009754,EC AGROVILA SAO SEBASTIAO,Estadual,6.5,6.3,6.4,6.4
+Anos iniciais,DF,5300108,Brasília,53009762,EC CACHOEIRINHA,Estadual,5.3,5.5,6.6,6.1
+Anos iniciais,DF,5300108,Brasília,53009770,EC CERAMICA DA BENCAO,Estadual,6.5,6.1,6.5,5.8
+Anos iniciais,DF,5300108,Brasília,53009797,CEF JATAI,Estadual,6,5.7,6.4,6
+Anos iniciais,DF,5300108,Brasília,53009860,CEF 306 DO RECANTO DAS EMAS,Estadual,6.1,5.9,5.8,5.4
+Anos iniciais,DF,5300108,Brasília,53009878,CEF 403 DE SANTA MARIA,Estadual,6.1,5.6,5.6,5.8
+Anos iniciais,DF,5300108,Brasília,53010060,EC 512 DE SAMAMBAIA,Estadual,6,5.7,5.7,5.9
+Anos iniciais,DF,5300108,Brasília,53011015,EC RIACHO FUNDO,Estadual,6,5.9,5.6,5.9
+Anos iniciais,DF,5300108,Brasília,53011490,CEF NOSSA SENHORA FATIMA,Estadual,6.2,6.2,5.6,5.6
+Anos iniciais,DF,5300108,Brasília,53011511,EC 218 DE SANTA MARIA,Estadual,6.2,5.8,6.3,6.2
+Anos iniciais,DF,5300108,Brasília,53011589,CEF 30 DE CEILANDIA,Estadual,5.6,5.3,5.9,5.6
+Anos iniciais,DF,5300108,Brasília,53012046,CEF 10 DO GUARA,Estadual,,,,6.1
+Anos iniciais,DF,5300108,Brasília,53012054,CEF SANTOS DUMONT,Estadual,6.7,,7.3,7.4
+Anos iniciais,DF,5300108,Brasília,53012070,EC AGUILHADA,Estadual,5.5,5.2,5,5.1
+Anos iniciais,DF,5300108,Brasília,53012089,EC 02 DO RIACHO FUNDO,Estadual,6.6,6.4,6.3,
+Anos iniciais,DF,5300108,Brasília,53012178,EC SAO BARTOLOMEU,Estadual,6.7,,,
+Anos iniciais,DF,5300108,Brasília,53012186,CEF 101 DO RECANTO DAS EMAS,Estadual,5.7,6.1,,
+Anos iniciais,DF,5300108,Brasília,53012496,EC VILA DO BOA,Estadual,6.1,5.7,5.7,5.4
+Anos iniciais,DF,5300108,Brasília,53012550,EC LOBEIRAL,Estadual,5.9,5.6,5,
+Anos iniciais,DF,5300108,Brasília,53012666,CEF BONSUCESSO,Estadual,6.5,6.2,6.1,5.4
+Anos iniciais,DF,5300108,Brasília,53012739,EC REINO DAS FLORES,Estadual,6.1,,,5.7
+Anos iniciais,DF,5300108,Brasília,53012798,EC ASPALHA,Estadual,5.6,6.1,5.4,
+Anos iniciais,DF,5300108,Brasília,53012828,CEF 801 DO RECANTO DAS EMAS,Estadual,6.4,5.9,5.6,5.4
+Anos iniciais,DF,5300108,Brasília,53012887,EC 401 DO RECANTO DAS EMAS,Estadual,6.1,5.6,5.8,5.9
+Anos iniciais,DF,5300108,Brasília,53013239,CEF 802 DO RECANTO DAS EMAS,Estadual,5.6,4.7,5,5
+Anos iniciais,DF,5300108,Brasília,53013247,EC 510 DO RECANTO DAS EMAS,Estadual,5.7,,5.1,5.2
+Anos iniciais,DF,5300108,Brasília,53013280,EC VALE DO SOL,Estadual,6.1,,5.6,6.4
+Anos iniciais,DF,5300108,Brasília,53013352,COL MILITAR DOM PEDRO II,Estadual,7.7,,8,7.4
+Anos iniciais,DF,5300108,Brasília,53013484,EC 104 DE SAO SEBASTIAO,Estadual,6.6,5.9,6.1,
+Anos iniciais,DF,5300108,Brasília,53013492,EC BASEVI,Estadual,6.5,,6.6,5.9
+Anos iniciais,DF,5300108,Brasília,53013506,EC CORREGO DO ARROZAL,Estadual,5.3,4.7,4.5,5.6
+Anos iniciais,DF,5300108,Brasília,53013530,CEF 301 DO RECANTO DAS EMAS,Estadual,5.6,5.7,5.7,5.7
+Anos iniciais,DF,5300108,Brasília,53013557,EC 01 DO RIACHO FUNDO II,Estadual,6.2,6,6,5.6
+Anos iniciais,DF,5300108,Brasília,53013565,EC 215 DE SANTA MARIA,Estadual,6,5.9,6.3,6.7
+Anos iniciais,DF,5300108,Brasília,53013867,EC 604 DE SAMAMBAIA,Estadual,6.4,6,6.6,6.3
+Anos iniciais,DF,5300108,Brasília,53014235,EC 100 DE SANTA MARIA,Estadual,6.3,6,5.9,6.4
+Anos iniciais,DF,5300108,Brasília,53014260,CEF 602 DO RECANTO DAS EMAS,Estadual,5.7,5.3,5.5,5.5
+Anos iniciais,DF,5300108,Brasília,53014278,EC VALE VERDE,Estadual,4.7,5.5,5.6,5.3
+Anos iniciais,DF,5300108,Brasília,53014286,EC 303 DE SAO SEBASTIAO,Estadual,6.2,5.8,6.1,5.6
+Anos iniciais,DF,5300108,Brasília,53014294,CEF 418 DE SANTA MARIA,Estadual,6,5.4,5.9,6.3
+Anos iniciais,DF,5300108,Brasília,53014545,EC 01 INCRA 08,Estadual,5.9,5.6,5.9,6
+Anos iniciais,DF,5300108,Brasília,53014570,EC VILA NOVA,Estadual,6.2,5.8,5.6,5.8
+Anos iniciais,DF,5300108,Brasília,53014588,EC BELA VISTA,Estadual,5.9,5.6,5.2,5.6
+Anos iniciais,DF,5300108,Brasília,53014600,EC 404 DO RECANTO DAS EMAS,Estadual,5.9,5.1,5.3,5.9
+Anos iniciais,DF,5300108,Brasília,53014855,EC 65 DE CEILANDIA,Estadual,5.4,5.4,5.1,5.5
+Anos iniciais,DF,5300108,Brasília,53014863,EC 02 DO RIACHO FUNDO II,Estadual,6.5,6.5,6.1,6.8
+Anos iniciais,DF,5300108,Brasília,53014871,EC 01 DE ITAPOA,Estadual,5.7,5.3,4.7,
+Anos iniciais,DF,5300108,Brasília,53016793,EC 203 DO RECANTO DAS EMAS,Estadual,5.7,5.9,5.4,5.7
+Anos iniciais,DF,5300108,Brasília,53017005,EC 06 DO PARANOA,Estadual,5.5,5.3,5.6,5.1
+Anos iniciais,DF,5300108,Brasília,53017064,EC 502 DE SAMAMBAIA,Estadual,5.9,6.4,6.4,6.7
+Anos iniciais,DF,5300108,Brasília,53017080,CEF 03 DA ESTRUTURAL,Estadual,,4.6,4.1,5
+Anos iniciais,DF,5300108,Brasília,53017412,CEF 09 DE SOBRADINHO,Estadual,5.5,,5.8,5.8
+Anos iniciais,DF,5300108,Brasília,53017544,EC COMUNIDADE DE APRENDIZAGEM DO PARANOA - EC CAP,Estadual,,,4.7,5.8
+Anos iniciais,DF,5300108,Brasília,53018362,EC JUSCELINO KUBITSCHEK - SOL NASCENTE,Estadual,,5.8,5.6,5.5
+Anos iniciais,DF,5300108,Brasília,53019369,CED AGUAS DO CERRADO,Estadual,,,5.6,5.8
+Anos iniciais,DF,5300108,Brasília,53019377,EC 03 DA ESTRUTURAL,Estadual,,,,6
+Anos iniciais,DF,5300108,Brasília,53019610,CEF 103 DO RECANTO DAS EMAS,Estadual,,,5.2,6.1
+Anos iniciais,DF,5300108,Brasília,53019652,EC 26 DE SETEMBRO,Estadual,,,5.2,5.9
+Anos iniciais,DF,5300108,Brasília,53019695,EC 502 DO ITAPOA,Estadual,,,6,
+Anos iniciais,DF,5300108,Brasília,53020154,EC DE AGUA QUENTE,Estadual,,,,6.1
+Anos iniciais,DF,5300108,Brasília,53020162,EC 203 DO ITAPOA,Estadual,,,,5.6
+Anos iniciais,DF,5300108,Brasília,53020219,COL MILITAR DOM PEDRO II UNIDADE 2,Estadual,,,,7.5
+Anos iniciais,DF,5300108,Brasília,53020480,CED JARDINS MANGUEIRAL,Estadual,,,,6.5
+Anos iniciais,DF,5300108,Brasília,53047010,EC 16 DE PLANALTINA,Estadual,5.8,5.5,5.4,5.6
+Anos iniciais,DF,5300108,Brasília,53047028,EC 01 DO ARAPOANGA,Estadual,5.9,6.2,5.7,5.5
+Anos iniciais,DF,5300108,Brasília,53068017,EC 02 DE VICENTE PIRES,Estadual,6.8,6.2,6.4,6.4
+Anos iniciais,DF,5300108,Brasília,53068025,EC 09 DE BRAZLANDIA,Estadual,5.7,5.3,5.5,5.6
+Anos iniciais,DF,5300108,Brasília,53068041,EC 17 DE SOBRADINHO,Estadual,5.7,5.5,5.2,5.8
+Anos iniciais,DF,5300108,Brasília,53068050,EC 16 DE SOBRADINHO,Estadual,5.9,5.2,5.5,6
+Anos iniciais,DF,5300108,Brasília,53068076,CEF 02 DO ARAPOANGA,Estadual,5.4,,5,5.2
+Anos iniciais,DF,5300108,Brasília,53068084,EC 15 DE PLANALTINA,Estadual,4.8,5.1,5.2,
+Anos iniciais,DF,5300108,Brasília,53068106,CEF LOBO GUARA,Estadual,6.3,,5.6,5.7
+Anos iniciais,DF,5300108,Brasília,53068130,EC 66 DE CEILANDIA,Estadual,5.7,5.2,5.2,5.2
+Anos iniciais,DF,5300108,Brasília,53068149,CEF 32 DE CEILANDIA,Estadual,5.5,5.1,5.2,5.6
+Anos iniciais,DF,5300108,Brasília,53068157,CEF 02 DA ESTRUTURAL,Estadual,4.7,4.9,4.6,4.8
+Anos iniciais,DF,5300108,Brasília,53068165,EC 02 DA ESTRUTURAL,Estadual,,5.2,6,5.1
+Anos iniciais,DF,5300108,Brasília,53068173,EC 831 DE SAMAMBAIA,Estadual,5.6,5.9,5.2,5.5
+Anos iniciais,DF,5300108,Brasília,53068190,EC 01 DO PORTO RICO,Estadual,5.7,,5.4,5.7
+Anos iniciais,DF,5300108,Brasília,53068203,EC 02 DO ITAPOA,Estadual,5.8,5.2,5.6,
+Anos iniciais,DF,5300108,Brasília,53068220,EC DOM BOSCO,Estadual,6.2,6.1,5.7,6.1
+Anos iniciais,DF,5300108,Brasília,53068238,EC VILA BURITIS,Estadual,6.2,6.2,6.5,
+Anos finais,DF,5300108,Brasília,53000846,CEF 01 DE BRASILIA,Estadual,5.1,5.7,,4.9
+Anos finais,DF,5300108,Brasília,53000854,CEF 01 DO PLANALTO,Estadual,,,4.2,4
+Anos finais,DF,5300108,Brasília,53000870,CEF 03 DE BRASILIA,Estadual,,5.5,5.4,5
+Anos finais,DF,5300108,Brasília,53000889,CEF 04 DE BRASILIA,Estadual,5.7,,5.4,5.8
+Anos finais,DF,5300108,Brasília,53000897,CEF 05 DE BRASILIA,Estadual,5.8,5.7,5.3,
+Anos finais,DF,5300108,Brasília,53000919,CEF GAN,Estadual,5.2,,5,5.3
+Anos finais,DF,5300108,Brasília,53000927,CEF POLIVALENTE,Estadual,5.6,,5.2,5.9
+Anos finais,DF,5300108,Brasília,53001265,CEF CASEB,Estadual,5.6,,5.7,5.3
+Anos finais,DF,5300108,Brasília,53001354,COL MILITAR DE BRASILIA,Federal,,7.2,7.1,7.1
+Anos finais,DF,5300108,Brasília,53001443,CEF 102 NORTE,Estadual,,5.2,5.2,5.7
+Anos finais,DF,5300108,Brasília,53001460,CEF 104 NORTE,Estadual,4.6,,5.2,5.1
+Anos finais,DF,5300108,Brasília,53001567,CEF 214 SUL,Estadual,5,,,4.1
+Anos finais,DF,5300108,Brasília,53001702,CEF 405 SUL,Estadual,4.6,5.2,5.2,5.1
+Anos finais,DF,5300108,Brasília,53001729,CEF 410 NORTE,Estadual,4.4,,5.3,4.7
+Anos finais,DF,5300108,Brasília,53002466,CEF PONTE ALTA DO BAIXO,Estadual,4.5,4.6,4.4,5.4
+Anos finais,DF,5300108,Brasília,53002474,CED GESNER TEIXEIRA,Estadual,4.5,,4.4,4.6
+Anos finais,DF,5300108,Brasília,53002482,CED 08 DO GAMA,Estadual,5.6,5,5,6
+Anos finais,DF,5300108,Brasília,53002490,CEF 04 DO GAMA,Estadual,,5,4.8,5.4
+Anos finais,DF,5300108,Brasília,53002504,CEF 05 DO GAMA - CCMDF,Estadual,,5,4.5,4.9
+Anos finais,DF,5300108,Brasília,53002512,CEF 08 DO GAMA,Estadual,,4.6,3.8,4.5
+Anos finais,DF,5300108,Brasília,53002539,CEF 10 DO GAMA,Estadual,4.5,4.9,5.6,5.3
+Anos finais,DF,5300108,Brasília,53002547,CEF 11 DO GAMA,Estadual,4.6,4.9,4.8,4.7
+Anos finais,DF,5300108,Brasília,53002563,CED 07 DO GAMA,Estadual,,5.5,,5.3
+Anos finais,DF,5300108,Brasília,53002784,CEF 01 DO GAMA,Estadual,5,,5,4.8
+Anos finais,DF,5300108,Brasília,53003004,CEF 03 DO GAMA,Estadual,5.8,5.4,5.9,5.8
+Anos finais,DF,5300108,Brasília,53003047,CED ENGENHO DAS LAJES,Estadual,,4.7,,2.8
+Anos finais,DF,5300108,Brasília,53003063,CEF PONTE ALTA NORTE,Estadual,5.1,,5.1,4.8
+Anos finais,DF,5300108,Brasília,53003071,CEF 15 DO GAMA,Estadual,5.1,5,5.4,5.2
+Anos finais,DF,5300108,Brasília,53003446,CEF 03 DE TAGUATINGA,Estadual,,5.3,4.5,4.4
+Anos finais,DF,5300108,Brasília,53003454,CEF 04 DE TAGUATINGA,Estadual,4.9,5.3,5.2,4.5
+Anos finais,DF,5300108,Brasília,53003462,CEF 05 DE TAGUATINGA,Estadual,3.8,5.2,4.7,4.9
+Anos finais,DF,5300108,Brasília,53003470,CEF 08 DE TAGUATINGA,Estadual,5.2,5.7,4.9,4.6
+Anos finais,DF,5300108,Brasília,53003489,CEF 09 DE TAGUATINGA,Estadual,4.8,,,
+Anos finais,DF,5300108,Brasília,53003497,CEF 10 DE TAGUATINGA,Estadual,4.7,5.1,,4.6
+Anos finais,DF,5300108,Brasília,53003500,CEF 11 DE TAGUATINGA,Estadual,4.8,5.4,5.2,5
+Anos finais,DF,5300108,Brasília,53003519,CEF 12 DE TAGUATINGA,Estadual,,4.6,4.4,4.3
+Anos finais,DF,5300108,Brasília,53003527,CEF 14 DE TAGUATINGA,Estadual,4.8,5.4,,4.9
+Anos finais,DF,5300108,Brasília,53003535,CEF 15 DE TAGUATINGA,Estadual,5.2,5.7,5.6,5.5
+Anos finais,DF,5300108,Brasília,53003594,CED 04 DE TAGUATINGA,Estadual,,,,4
+Anos finais,DF,5300108,Brasília,53004221,CEF 19 DE TAGUATINGA - CCMDF,Estadual,4.7,,5.4,5.5
+Anos finais,DF,5300108,Brasília,53004256,CEF 17 DE TAGUATINGA,Estadual,5,,4.9,5
+Anos finais,DF,5300108,Brasília,53004280,CEF 16 DE TAGUATINGA,Estadual,4.9,,4.9,5.2
+Anos finais,DF,5300108,Brasília,53004388,CEF VILA AREAL,Estadual,5.5,4.6,4.4,5
+Anos finais,DF,5300108,Brasília,53004981,CED INCRA 08,Estadual,4.4,,,
+Anos finais,DF,5300108,Brasília,53004990,CEF 01 DE BRAZLANDIA,Estadual,5.4,5.5,5,5.3
+Anos finais,DF,5300108,Brasília,53005007,CED VENDINHA,Estadual,,4.4,,4.4
+Anos finais,DF,5300108,Brasília,53005023,CED 02 DE BRAZLANDIA - CCMDF,Estadual,5,,4.6,4.6
+Anos finais,DF,5300108,Brasília,53005090,CEF 02 DE BRAZLANDIA,Estadual,5.1,5.2,5.6,5.3
+Anos finais,DF,5300108,Brasília,53005171,CED 04 DE BRAZLANDIA,Estadual,3.6,,,5.3
+Anos finais,DF,5300108,Brasília,53005198,CEF INCRA 07,Estadual,4.5,,,5
+Anos finais,DF,5300108,Brasília,53005210,CED IRMA MARIA REGINA VELANES REGIS,Estadual,4,,,4.4
+Anos finais,DF,5300108,Brasília,53005333,CEF 01 DE SOBRADINHO,Estadual,,,,4.3
+Anos finais,DF,5300108,Brasília,53005341,CED 03 DE SOBRADINHO - CCMDF,Estadual,,,,4.6
+Anos finais,DF,5300108,Brasília,53005350,CEF 03 DE SOBRADINHO,Estadual,4.7,5.5,4.8,5.4
+Anos finais,DF,5300108,Brasília,53005368,CEF 04 DE SOBRADINHO,Estadual,5.3,,,
+Anos finais,DF,5300108,Brasília,53005376,CEF 05 DE SOBRADINHO,Estadual,5.5,,5.3,5.6
+Anos finais,DF,5300108,Brasília,53005392,CED FERCAL,Estadual,4.7,4.5,4.1,
+Anos finais,DF,5300108,Brasília,53005406,CEF QUEIMA LENCOL,Estadual,,,3.6,
+Anos finais,DF,5300108,Brasília,53005740,CED PROF CARLOS RAMOS MOTA,Estadual,4.3,,,4.5
+Anos finais,DF,5300108,Brasília,53005961,CEF 03 DE PLANALTINA,Estadual,,,,3.7
+Anos finais,DF,5300108,Brasília,53005988,CED PIPIRIPAU II,Estadual,3.6,,3.4,3.9
+Anos finais,DF,5300108,Brasília,53005996,CEF 01 DE PLANALTINA,Estadual,,,3.5,3.5
+Anos finais,DF,5300108,Brasília,53006003,CEF 02 DE PLANALTINA,Estadual,4.3,5.4,,4.8
+Anos finais,DF,5300108,Brasília,53006020,CEF RIO PRETO,Estadual,,,4.2,4.5
+Anos finais,DF,5300108,Brasília,53006038,CEF SAO JOSE,Estadual,4.5,4.5,4.8,5.2
+Anos finais,DF,5300108,Brasília,53006046,CED TAQUARA,Estadual,4.3,,3.9,4.8
+Anos finais,DF,5300108,Brasília,53006054,CED VARZEAS,Estadual,4.1,,,3.6
+Anos finais,DF,5300108,Brasília,53006160,CEF 04 DE PLANALTINA - CCMDF,Estadual,4.3,,,3.9
+Anos finais,DF,5300108,Brasília,53006240,CEF 08 DE PLANALTINA,Estadual,,4.8,4.4,
+Anos finais,DF,5300108,Brasília,53006364,CEF CERAMICAS REUNIDAS DOM BOSCO,Estadual,3.9,4.8,,4.6
+Anos finais,DF,5300108,Brasília,53006496,CED OSORIO BACCHIN,Estadual,4.4,,,4.4
+Anos finais,DF,5300108,Brasília,53006720,CED DO PAD-DF,Estadual,4.7,4.3,4.9,4.9
+Anos finais,DF,5300108,Brasília,53006810,CEF BURITI VERMELHO,Estadual,,,4.6,4.8
+Anos finais,DF,5300108,Brasília,53006860,CEF JARDIM II,Estadual,5.1,5.2,,4.5
+Anos finais,DF,5300108,Brasília,53006968,CED AGROURBANO IPE RIACHO FUNDO,Estadual,5.8,5.3,5.5,4.9
+Anos finais,DF,5300108,Brasília,53006976,CEF TELEBRASILIA,Estadual,5.5,,4.5,4.7
+Anos finais,DF,5300108,Brasília,53007042,CEF 01 DO NUCLEO BANDEIRANTE - CCMDF,Estadual,5,5.5,5.7,5.3
+Anos finais,DF,5300108,Brasília,53007069,CEF METROPOLITANA,Estadual,5.1,5.4,4.8,
+Anos finais,DF,5300108,Brasília,53007280,CEF 02 DE CEILANDIA,Estadual,4.5,5,,5
+Anos finais,DF,5300108,Brasília,53007298,CEF 04 DE CEILANDIA,Estadual,5.2,,4.3,4
+Anos finais,DF,5300108,Brasília,53007301,CEF 07 DE CEILANDIA,Estadual,4.1,,,4.7
+Anos finais,DF,5300108,Brasília,53007310,CEF 10 DE CEILANDIA,Estadual,5.1,5,4.7,5
+Anos finais,DF,5300108,Brasília,53007328,CEF 11 DE CEILANDIA,Estadual,,5,5.1,4.4
+Anos finais,DF,5300108,Brasília,53007336,CEF 12 DE CEILANDIA,Estadual,5,,,4.1
+Anos finais,DF,5300108,Brasília,53007344,CEF 13 DE CEILANDIA,Estadual,,5,,5.1
+Anos finais,DF,5300108,Brasília,53007352,CEF 14 DE CEILANDIA,Estadual,,4.8,4.6,4.9
+Anos finais,DF,5300108,Brasília,53007360,CED 14 DE CEILANDIA,Estadual,5,5.2,5.1,
+Anos finais,DF,5300108,Brasília,53007379,CEF 16 DE CEILANDIA,Estadual,4.8,,4.5,4.6
+Anos finais,DF,5300108,Brasília,53007395,CEF 18 DE CEILANDIA,Estadual,5.4,5.4,,5.2
+Anos finais,DF,5300108,Brasília,53007409,CEF 19 DE CEILANDIA,Estadual,,4.7,4.1,4.2
+Anos finais,DF,5300108,Brasília,53007417,CEF 20 DE CEILANDIA,Estadual,4.4,,5.6,4.8
+Anos finais,DF,5300108,Brasília,53007522,CEF 25 DE CEILANDIA,Estadual,,4.7,,
+Anos finais,DF,5300108,Brasília,53007549,CED 07 DE CEILANDIA - CCMDF,Estadual,3.3,,4.8,4.8
+Anos finais,DF,5300108,Brasília,53007689,CEF 35 DE CEILANDIA,Estadual,4.6,4.6,,3.9
+Anos finais,DF,5300108,Brasília,53007883,CEF 26 DE CEILANDIA,Estadual,5.1,5.4,5.1,5.3
+Anos finais,DF,5300108,Brasília,53007921,CED 11 DE CEILANDIA,Estadual,5.1,4.3,4.2,4.6
+Anos finais,DF,5300108,Brasília,53007972,CEF 33 DE CEILANDIA,Estadual,4.1,5.2,5.2,5.2
+Anos finais,DF,5300108,Brasília,53008049,CEF 31 DE CEILANDIA,Estadual,5,,,4.7
+Anos finais,DF,5300108,Brasília,53008081,CEF 34 DE CEILANDIA,Estadual,,4.6,4.2,4.3
+Anos finais,DF,5300108,Brasília,53008111,CEF BOA ESPERANCA,Estadual,4.6,4.6,4.9,
+Anos finais,DF,5300108,Brasília,53008146,CED INCRA 09,Estadual,4.3,,4.6,5.3
+Anos finais,DF,5300108,Brasília,53008391,CEF 01 DO GUARA,Estadual,,5,5.3,4.4
+Anos finais,DF,5300108,Brasília,53008405,CEF 04 DO GUARA,Estadual,,,,3.4
+Anos finais,DF,5300108,Brasília,53008430,CEF 08 DO GUARA,Estadual,,,3.9,
+Anos finais,DF,5300108,Brasília,53008456,CED 01 DO GUARA,Estadual,4.4,,,4.8
+Anos finais,DF,5300108,Brasília,53008472,CED 03 DO GUARA,Estadual,3.9,,,
+Anos finais,DF,5300108,Brasília,53008480,CED 04 DO GUARA,Estadual,,,,3.5
+Anos finais,DF,5300108,Brasília,53008529,CEF 02 DO GUARA,Estadual,,,4.5,4.3
+Anos finais,DF,5300108,Brasília,53008774,CEF 01 DO CRUZEIRO,Estadual,5.2,5.8,5.2,5
+Anos finais,DF,5300108,Brasília,53008782,CEF ATHOS BULCAO,Estadual,4.9,4.8,4.9,
+Anos finais,DF,5300108,Brasília,53008979,CED MYRIAM ERVILHA,Estadual,4.6,4.6,4.8,4.3
+Anos finais,DF,5300108,Brasília,53008987,CEF 404 DE SAMAMBAIA,Estadual,4.9,4.7,5.2,5
+Anos finais,DF,5300108,Brasília,53008995,CEF 312 DE SAMAMBAIA,Estadual,4.6,4.7,4.9,4.7
+Anos finais,DF,5300108,Brasília,53009002,CEF 411 DE SAMAMBAIA,Estadual,4.6,4.3,4,3.9
+Anos finais,DF,5300108,Brasília,53009010,CEF 507 DE SAMAMBAIA - CCMDF,Estadual,3.2,,3.8,4.2
+Anos finais,DF,5300108,Brasília,53009070,CEF 120 DE SAMAMBAIA,Estadual,4.6,,4.4,4.9
+Anos finais,DF,5300108,Brasília,53009150,CEF 407 DE SAMAMBAIA - CCMDF,Estadual,,4.7,4.6,4.7
+Anos finais,DF,5300108,Brasília,53009177,CEF 412 DE SAMAMBAIA,Estadual,5.1,,5.4,5.1
+Anos finais,DF,5300108,Brasília,53009312,CEF 01 DA CANDANGOLANDIA,Estadual,5.2,5.3,5,4.4
+Anos finais,DF,5300108,Brasília,53009347,CEF TAMANDUA,Estadual,4.3,,4.2,4.3
+Anos finais,DF,5300108,Brasília,53009355,CEF 106 DO RECANTO DAS EMAS,Estadual,4.7,4.9,4.4,4.5
+Anos finais,DF,5300108,Brasília,53009380,CED CASA GRANDE,Estadual,4.3,3.8,,4.9
+Anos finais,DF,5300108,Brasília,53009410,CEF 01 DO LAGO NORTE,Estadual,,4.5,,
+Anos finais,DF,5300108,Brasília,53009460,CED VARGEM BONITA,Estadual,4.8,4.7,4.7,4.3
+Anos finais,DF,5300108,Brasília,53009584,CEF 06 DE BRASILIA,Estadual,,,4.9,
+Anos finais,DF,5300108,Brasília,53009665,CEF 308 DE SANTA MARIA,Estadual,,4.1,4.4,4.3
+Anos finais,DF,5300108,Brasília,53009690,CEF 316 DE SANTA MARIA,Estadual,,5,,4.4
+Anos finais,DF,5300108,Brasília,53009711,CEF SARGENTO LIMA,Estadual,5.7,,5.7,
+Anos finais,DF,5300108,Brasília,53009738,CEF CERAMICA SAO PAULO,Estadual,4.8,5,4.6,5.1
+Anos finais,DF,5300108,Brasília,53009797,CEF JATAI,Estadual,4.4,5.5,5.1,4.9
+Anos finais,DF,5300108,Brasília,53009851,CEF 213 DE SANTA MARIA,Estadual,4.8,,4.7,4.8
+Anos finais,DF,5300108,Brasília,53010000,CED 416 DE SANTA MARIA-CCMDF,Estadual,,4.7,4.8,4.8
+Anos finais,DF,5300108,Brasília,53010019,CED 619 DE SAMAMBAIA,Estadual,,3.9,,
+Anos finais,DF,5300108,Brasília,53010027,CEF 504 DE SAMAMBAIA,Estadual,5.4,4.7,4,4.8
+Anos finais,DF,5300108,Brasília,53011023,CED 02 DO RIACHO FUNDO,Estadual,4.5,4.3,4.5,4.5
+Anos finais,DF,5300108,Brasília,53011040,CEF DO BOSQUE,Estadual,,4.5,4.6,4.9
+Anos finais,DF,5300108,Brasília,53011066,CED 104 DO RECANTO DAS EMAS,Estadual,,4.4,,
+Anos finais,DF,5300108,Brasília,53011490,CEF NOSSA SENHORA FATIMA,Estadual,4.2,5.1,4.4,5.1
+Anos finais,DF,5300108,Brasília,53011503,CEF 209 DE SANTA MARIA,Estadual,4.5,,4.9,4.2
+Anos finais,DF,5300108,Brasília,53011520,CED DARCY RIBEIRO,Estadual,4.4,5,4.8,4.8
+Anos finais,DF,5300108,Brasília,53011562,CEF 519 DE SAMAMBAIA,Estadual,,4.7,4.8,4.5
+Anos finais,DF,5300108,Brasília,53011589,CEF 30 DE CEILANDIA,Estadual,,3.8,,4
+Anos finais,DF,5300108,Brasília,53011597,CEF 427 DE SAMAMBAIA,Estadual,,5,4,4.3
+Anos finais,DF,5300108,Brasília,53011600,CEF 206 DO RECANTO DAS EMAS,Estadual,4.4,5.3,5.2,5.2
+Anos finais,DF,5300108,Brasília,53011988,CED SAO JOSE,Estadual,4.7,4.8,4.5,4.2
+Anos finais,DF,5300108,Brasília,53012011,CED ESTANCIA III-CCMDF,Estadual,,,3.4,
+Anos finais,DF,5300108,Brasília,53012038,CEF 07 DE SOBRADINHO,Estadual,,4.9,3.8,
+Anos finais,DF,5300108,Brasília,53012046,CEF 10 DO GUARA,Estadual,4.8,,,
+Anos finais,DF,5300108,Brasília,53012054,CEF SANTOS DUMONT,Estadual,5.7,5.8,5.6,
+Anos finais,DF,5300108,Brasília,53012062,CEF 201 DE SANTA MARIA,Estadual,4.7,,4.4,4.6
+Anos finais,DF,5300108,Brasília,53012119,CED 308 DO RECANTO DAS EMAS - CCMDF,Estadual,,5.1,4.9,4.7
+Anos finais,DF,5300108,Brasília,53012127,CEF 405 DO RECANTO DAS EMAS,Estadual,,4.4,4.2,3.9
+Anos finais,DF,5300108,Brasília,53012186,CEF 101 DO RECANTO DAS EMAS,Estadual,5,5.5,,4.8
+Anos finais,DF,5300108,Brasília,53012429,CEF 01 DO PARANOA - CCMDF,Estadual,3.7,,4.1,4.1
+Anos finais,DF,5300108,Brasília,53012542,CEM 04 DE SOBRADINHO,Estadual,4.6,,,
+Anos finais,DF,5300108,Brasília,53012593,CEF 103 DE SANTA MARIA,Estadual,4.8,5,4.4,4.4
+Anos finais,DF,5300108,Brasília,53012666,CEF BONSUCESSO,Estadual,5.5,,4.8,5.6
+Anos finais,DF,5300108,Brasília,53012747,CEF ARAPOANGA,Estadual,5,5.3,4.7,5.5
+Anos finais,DF,5300108,Brasília,53012828,CEF 801 DO RECANTO DAS EMAS,Estadual,,5.3,4.4,
+Anos finais,DF,5300108,Brasília,53013034,CEF 01 DO RIACHO FUNDO II - CCMDF,Estadual,4.5,,,4
+Anos finais,DF,5300108,Brasília,53013239,CEF 802 DO RECANTO DAS EMAS,Estadual,,4.7,5,4.9
+Anos finais,DF,5300108,Brasília,53013352,COL MILITAR DOM PEDRO II,Estadual,6.6,,6.7,7.3
+Anos finais,DF,5300108,Brasília,53013522,CEF 08 DE SOBRADINHO,Estadual,4.6,,4.8,4
+Anos finais,DF,5300108,Brasília,53013972,CEF 07 DE BRASILIA,Estadual,,,4.5,4.6
+Anos finais,DF,5300108,Brasília,53014227,CEF 03 DO PARANOA,Estadual,,,4,
+Anos finais,DF,5300108,Brasília,53014260,CEF 602 DO RECANTO DAS EMAS,Estadual,,4.4,,4
+Anos finais,DF,5300108,Brasília,53014553,CEF 03 DE BRAZLANDIA,Estadual,4.8,4.9,,4.2
+Anos finais,DF,5300108,Brasília,53014880,CED SAO BARTOLOMEU,Estadual,,,4.3,4.7
+Anos finais,DF,5300108,Brasília,53015495,COL MILITAR TIRADENTES,Estadual,7.3,,6.5,7.4
+Anos finais,DF,5300108,Brasília,53015584,CEF 04 DO PARANOA,Estadual,,,,3.5
+Anos finais,DF,5300108,Brasília,53016378,CED 01 DO ITAPOA - CCMDF,Estadual,3.9,,3.6,
+Anos finais,DF,5300108,Brasília,53017080,CEF 03 DA ESTRUTURAL,Estadual,4.2,,,
+Anos finais,DF,5300108,Brasília,53017412,CEF 09 DE SOBRADINHO,Estadual,,4.4,4.5,
+Anos finais,DF,5300108,Brasília,53018605,CEF 113 DO RECANTO DAS EMAS,Estadual,4.6,4.3,,
+Anos finais,DF,5300108,Brasília,53019385,CED ZUMBI DOS PALMARES,Estadual,,,4.5,3.7
+Anos finais,DF,5300108,Brasília,53019601,CEF DOUTORA ZILDA ARNS,Estadual,,4.4,,3.6
+Anos finais,DF,5300108,Brasília,53019610,CEF 103 DO RECANTO DAS EMAS,Estadual,,,3.2,
+Anos finais,DF,5300108,Brasília,53020120,CED 203 DO RECANTO DAS EMAS,Estadual,,,,4.2
+Anos finais,DF,5300108,Brasília,53020219,COL MILITAR DOM PEDRO II UNIDADE 2,Estadual,,,,6.2
+Anos finais,DF,5300108,Brasília,53020480,CED JARDINS MANGUEIRAL,Estadual,,,,5.4
+Anos finais,DF,5300108,Brasília,53048008,CED 01 DA ESTRUTURAL - CCMDF,Estadual,,5.2,4.1,4.6
+Anos finais,DF,5300108,Brasília,53051009,CEM JULIA KUBITSCHEK,Estadual,4.6,,,
+Anos finais,DF,5300108,Brasília,53068068,CED DONA AMERICA GUIMARAES,Estadual,4.1,,3.7,4.2
+Anos finais,DF,5300108,Brasília,53068106,CEF LOBO GUARA,Estadual,5,5.2,4.1,4.8
+Anos finais,DF,5300108,Brasília,53068114,CEF 27 DE CEILANDIA,Estadual,4.3,4.8,,4
+Anos finais,DF,5300108,Brasília,53068122,CEF 28 DE CEILANDIA,Estadual,,,4.6,4.4
+Anos finais,DF,5300108,Brasília,53068149,CEF 32 DE CEILANDIA,Estadual,4.4,,4.3,4.3
+Anos finais,DF,5300108,Brasília,53068211,CEF MIGUEL ARCANJO,Estadual,4.5,4.7,4.1,4.3
+Ensino médio,DF,5300108,Brasília,53000986,CEM PAULO FREIRE,Estadual,,,,3.7
+Ensino médio,DF,5300108,Brasília,53001010,CEM ASA NORTE - CEAN,Estadual,4.3,,,
+Ensino médio,DF,5300108,Brasília,53001036,CEM ELEFANTE BRANCO,Estadual,,,3.3,
+Ensino médio,DF,5300108,Brasília,53001044,CED GISNO,Estadual,3.5,,,
+Ensino médio,DF,5300108,Brasília,53001206,CEM SETOR LESTE,Estadual,4.8,4.9,4.2,3.6
+Ensino médio,DF,5300108,Brasília,53001214,CEM SETOR OESTE,Estadual,,5,,4.3
+Ensino médio,DF,5300108,Brasília,53001354,COL MILITAR DE BRASILIA,Federal,,6.5,,5.9
+Ensino médio,DF,5300108,Brasília,53002482,CED 08 DO GAMA,Estadual,4.9,4.5,4.7,5.3
+Ensino médio,DF,5300108,Brasília,53002580,CEM 01 DO GAMA,Estadual,4.4,4,4.3,4.4
+Ensino médio,DF,5300108,Brasília,53002598,CEM 02 DO GAMA,Estadual,4.1,,,3.3
+Ensino médio,DF,5300108,Brasília,53002601,CEM 03 DO GAMA,Estadual,,,,3.5
+Ensino médio,DF,5300108,Brasília,53002610,CED 06 DO GAMA,Estadual,4.1,,3.5,
+Ensino médio,DF,5300108,Brasília,53003047,CED ENGENHO DAS LAJES,Estadual,3.4,,,2.8
+Ensino médio,DF,5300108,Brasília,53003586,CEM 03 DE TAGUATINGA,Estadual,3.9,,4,
+Ensino médio,DF,5300108,Brasília,53003594,CED 04 DE TAGUATINGA,Estadual,,,,3.6
+Ensino médio,DF,5300108,Brasília,53003608,CEM 05 DE TAGUATINGA,Estadual,,,3.7,
+Ensino médio,DF,5300108,Brasília,53003616,CED 06 DE TAGUATINGA,Estadual,,,,3.2
+Ensino médio,DF,5300108,Brasília,53003624,CEMI A EP DE TAGUATINGA,Estadual,3.9,,4.2,
+Ensino médio,DF,5300108,Brasília,53003632,CEM AVE BRANCA,Estadual,,4.5,4,4.1
+Ensino médio,DF,5300108,Brasília,53003683,CEM TAGUATINGA NORTE,Estadual,4.6,,4.1,3.8
+Ensino médio,DF,5300108,Brasília,53003691,CEM EIT,Estadual,,,4.4,
+Ensino médio,DF,5300108,Brasília,53004981,CED INCRA 08,Estadual,4.8,,3.7,3.6
+Ensino médio,DF,5300108,Brasília,53005015,CEM 01 DE BRAZLANDIA,Estadual,4.9,,3.9,3.6
+Ensino médio,DF,5300108,Brasília,53005171,CED 04 DE BRAZLANDIA,Estadual,4.2,,3.8,4.5
+Ensino médio,DF,5300108,Brasília,53005210,CED IRMA MARIA REGINA VELANES REGIS,Estadual,4.8,,,3.3
+Ensino médio,DF,5300108,Brasília,53005341,CED 03 DE SOBRADINHO - CCMDF,Estadual,,,4.4,4.3
+Ensino médio,DF,5300108,Brasília,53005465,CEM 01 DE SOBRADINHO,Estadual,,,3.8,
+Ensino médio,DF,5300108,Brasília,53005473,CEM 02 DE SOBRADINHO,Estadual,4.2,,4.4,3.7
+Ensino médio,DF,5300108,Brasília,53005740,CED PROF CARLOS RAMOS MOTA,Estadual,4,,4.1,3.7
+Ensino médio,DF,5300108,Brasília,53005988,CED PIPIRIPAU II,Estadual,,,3.6,
+Ensino médio,DF,5300108,Brasília,53006046,CED TAQUARA,Estadual,,4.3,,5.1
+Ensino médio,DF,5300108,Brasília,53006054,CED VARZEAS,Estadual,4.6,,,3.5
+Ensino médio,DF,5300108,Brasília,53006070,CEM 02 DE PLANALTINA,Estadual,,,3.7,4.1
+Ensino médio,DF,5300108,Brasília,53006178,IFB - CAMPUS PLANALTINA,Federal,,,,3.4
+Ensino médio,DF,5300108,Brasília,53006496,CED OSORIO BACCHIN,Estadual,3.4,4.1,,4.1
+Ensino médio,DF,5300108,Brasília,53006720,CED DO PAD-DF,Estadual,4.1,,4.3,3.9
+Ensino médio,DF,5300108,Brasília,53006739,CEM 01 DO PARANOA,Estadual,3.5,,,
+Ensino médio,DF,5300108,Brasília,53006968,CED AGROURBANO IPE RIACHO FUNDO,Estadual,4.3,4,4.3,3.9
+Ensino médio,DF,5300108,Brasília,53006984,CEM 01 DO RIACHO FUNDO,Estadual,4.4,4.4,,3.4
+Ensino médio,DF,5300108,Brasília,53007077,CEM URSO BRANCO,Estadual,4.7,4.4,4.1,4.4
+Ensino médio,DF,5300108,Brasília,53007360,CED 14 DE CEILANDIA,Estadual,3.7,,3.8,3.9
+Ensino médio,DF,5300108,Brasília,53007387,CED 15 DE CEILANDIA,Estadual,,,,2.5
+Ensino médio,DF,5300108,Brasília,53007492,CEM 02 DE CEILANDIA,Estadual,,,,3.7
+Ensino médio,DF,5300108,Brasília,53007506,CEM 03 DE CEILANDIA,Estadual,3.3,,,3.2
+Ensino médio,DF,5300108,Brasília,53007514,CEM 04 DE CEILANDIA,Estadual,,,,3.4
+Ensino médio,DF,5300108,Brasília,53007530,CED 06 DE CEILANDIA,Estadual,4.5,,,
+Ensino médio,DF,5300108,Brasília,53007549,CED 07 DE CEILANDIA - CCMDF,Estadual,,,3.7,3.3
+Ensino médio,DF,5300108,Brasília,53007557,CEM 09 DE CEILANDIA,Estadual,4.3,,,3.8
+Ensino médio,DF,5300108,Brasília,53007565,CEM 10 DE CEILANDIA,Estadual,3.8,,3.8,
+Ensino médio,DF,5300108,Brasília,53007921,CED 11 DE CEILANDIA,Estadual,4.4,,4,3.4
+Ensino médio,DF,5300108,Brasília,53008146,CED INCRA 09,Estadual,,,,3.3
+Ensino médio,DF,5300108,Brasília,53008456,CED 01 DO GUARA,Estadual,,,,3.6
+Ensino médio,DF,5300108,Brasília,53008464,CEM 01 DO GUARA,Estadual,,,,4.5
+Ensino médio,DF,5300108,Brasília,53008472,CED 03 DO GUARA,Estadual,,,3.4,
+Ensino médio,DF,5300108,Brasília,53008480,CED 04 DO GUARA,Estadual,,,,3.1
+Ensino médio,DF,5300108,Brasília,53008790,CEMI DO CRUZEIRO,Estadual,,,5.1,4.3
+Ensino médio,DF,5300108,Brasília,53008804,CED 02 DO CRUZEIRO,Estadual,4.1,,3.9,
+Ensino médio,DF,5300108,Brasília,53008979,CED MYRIAM ERVILHA,Estadual,,3.7,,
+Ensino médio,DF,5300108,Brasília,53009029,CEM 304 DE SAMAMBAIA,Estadual,,,3,
+Ensino médio,DF,5300108,Brasília,53009380,CED CASA GRANDE,Estadual,,,,2.3
+Ensino médio,DF,5300108,Brasília,53009479,CED DO LAGO,Estadual,,4.1,5,4.6
+Ensino médio,DF,5300108,Brasília,53010000,CED 416 DE SANTA MARIA-CCMDF,Estadual,,4,4.7,
+Ensino médio,DF,5300108,Brasília,53010019,CED 619 DE SAMAMBAIA,Estadual,,3.3,,3.3
+Ensino médio,DF,5300108,Brasília,53011031,CEM 01 DE SAO SEBASTIAO,Estadual,,,3.4,
+Ensino médio,DF,5300108,Brasília,53011066,CED 104 DO RECANTO DAS EMAS,Estadual,4,,,3.6
+Ensino médio,DF,5300108,Brasília,53011520,CED DARCY RIBEIRO,Estadual,3.8,,,
+Ensino médio,DF,5300108,Brasília,53011996,CEM 414 DE SAMAMBAIA,Estadual,,3.9,3.9,4.2
+Ensino médio,DF,5300108,Brasília,53012097,CED 123 DE SAMAMBAIA,Estadual,,4.1,4.1,3.3
+Ensino médio,DF,5300108,Brasília,53012100,CED 16 DE CEILANDIA,Estadual,3.5,3.6,3.9,3.2
+Ensino médio,DF,5300108,Brasília,53012119,CED 308 DO RECANTO DAS EMAS - CCMDF,Estadual,,,4,3.9
+Ensino médio,DF,5300108,Brasília,53012194,CEM 111 DO RECANTO DAS EMAS,Estadual,4,,,3.7
+Ensino médio,DF,5300108,Brasília,53012356,CED DO LAGO NORTE,Estadual,,,,4.3
+Ensino médio,DF,5300108,Brasília,53012542,CEM 04 DE SOBRADINHO,Estadual,4.1,,,3
+Ensino médio,DF,5300108,Brasília,53012607,CEM 417 DE SANTA MARIA,Estadual,,,3.5,2.9
+Ensino médio,DF,5300108,Brasília,53012623,CEM 404 DE SANTA MARIA,Estadual,,4.3,3.6,3.3
+Ensino médio,DF,5300108,Brasília,53012720,CEM 02 DE BRAZLANDIA,Estadual,,4.3,3.8,3.6
+Ensino médio,DF,5300108,Brasília,53013352,COL MILITAR DOM PEDRO II,Estadual,,,6.4,5.9
+Ensino médio,DF,5300108,Brasília,53013840,CED STELLA DOS CHERUBINS GUIMARAES TROIS,Estadual,3.5,,4.3,3.8
+Ensino médio,DF,5300108,Brasília,53014308,CED POMPILIO MARQUES DE SOUZA,Estadual,3.3,,,
+Ensino médio,DF,5300108,Brasília,53014316,CED VALE DO AMANHECER,Estadual,3.9,,4,
+Ensino médio,DF,5300108,Brasília,53014812,CEMI EP DO GAMA,Estadual,6.2,6.2,5.9,5.7
+Ensino médio,DF,5300108,Brasília,53015215,IFB - CAMPUS BRASILIA,Federal,,,,4.8
+Ensino médio,DF,5300108,Brasília,53015223,IFB - CAMPUS TAGUATINGA,Federal,4.4,,,
+Ensino médio,DF,5300108,Brasília,53015231,IFB - CAMPUS SAMAMBAIA,Federal,,,,4.4
+Ensino médio,DF,5300108,Brasília,53015240,IFB - CAMPUS GAMA,Federal,5.5,,4.6,
+Ensino médio,DF,5300108,Brasília,53015380,IFB - CAMPUS RIACHO FUNDO,Federal,,,4.5,4.8
+Ensino médio,DF,5300108,Brasília,53015401,IFB - CAMPUS SAO SEBASTIAO,Federal,,,,4.4
+Ensino médio,DF,5300108,Brasília,53015495,COL MILITAR TIRADENTES,Estadual,,,6.2,
+Ensino médio,DF,5300108,Brasília,53019385,CED ZUMBI DOS PALMARES,Estadual,,,,3.4
+Ensino médio,DF,5300108,Brasília,53019407,CEM 804 DO RECANTO DAS EMAS,Estadual,,,,2.8
+Ensino médio,DF,5300108,Brasília,53019806,CED SAO FRANCISCO,Estadual,,,,3.1
+Ensino médio,DF,5300108,Brasília,53020120,CED 203 DO RECANTO DAS EMAS,Estadual,,,,3.7
+Ensino médio,DF,5300108,Brasília,53020480,CED JARDINS MANGUEIRAL,Estadual,,,,4.3
+Ensino médio,DF,5300108,Brasília,53048008,CED 01 DA ESTRUTURAL - CCMDF,Estadual,,2.8,,
+Ensino médio,DF,5300108,Brasília,53051009,CEM JULIA KUBITSCHEK,Estadual,4,,,
+Ensino médio,DF,5300108,Brasília,53068068,CED DONA AMERICA GUIMARAES,Estadual,3.8,,3.4,3.4
+Ensino médio,DF,5300108,Brasília,53068092,CED 01 DO RIACHO FUNDO II,Estadual,4,3.1,,
+Ensino médio,DF,5300108,Brasília,53068181,CED 310 DE SANTA MARIA,Estadual,,,3.2,3.5
