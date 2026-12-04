@@ -105,6 +105,27 @@ O rigor, para nós, não é um atributo retórico. É um procedimento.
 :::
 :::
 
+<!-- Clientes: mesma lista de sobre.qmd (seção "Quem já contou com o MAPA"). -->
+::: {#clientes .mapa-section}
+::: {.container}
+::: {.row .align-items-center}
+::: {.col-lg-4}
+<div class="mapa-eyebrow">Clientes</div>
+
+## Organizações que já contaram com o Núcleo MAPA.
+:::
+::: {.col-lg-8}
+<ul class="clientes-lista">
+<li>Grupo GEN</li>
+<li>Febraban</li>
+<li>Afya</li>
+<li>Childhood Brasil</li>
+</ul>
+:::
+:::
+:::
+:::
+
 <!-- Pesquisadores: textos e links copiados literalmente de pesquisadores.qmd. -->
 ::: {#pesquisadores .mapa-section}
 ::: {.container}
@@ -114,7 +135,7 @@ O rigor, para nós, não é um atributo retórico. É um procedimento.
 ::: {.col-md-6}
 ### Fábio Rocha
 
-Economista (UFOP), Mestre em Economia (UFABC) e filósofo (UFOP) com trajetória no setor público e em monitoramento, avaliação e produção de evidências para políticas públicas.
+Economista e filósofo (UFOP), mestre em Economia (UFABC), com pré-doutorado na FGV EESP e curso avançado em Avaliação de Políticas e Programas Sociais, incluindo avaliação de impacto e retorno econômico. Cofundador do Núcleo MAPA, passou pelo Instituto Unibanco, como Analista de Monitoramento e Avaliação, e pelo setor público, onde foi diretor de estudos econômicos. Atua com inferência causal e análise de microdados administrativos para produzir evidências sobre políticas públicas.
 
 <div class="mapa-links">
 <a href="http://lattes.cnpq.br/1956089489809622">Lattes</a>
@@ -126,7 +147,7 @@ Economista (UFOP), Mestre em Economia (UFABC) e filósofo (UFOP) com trajetória
 ::: {.col-md-6}
 ### Caio Sousa
 
-Engenheiro de Produção (UFRJ) e Mestre em Economia (UFABC), com experiência no mercado financeiro, possui trajetória em análise de dados, macroeconomia, microeconometria e avaliação de políticas públicas. Atualmente atua como consultor temporário do Banco Interamericano de Desenvolvimento (BID).
+Engenheiro de Produção (UFRJ), Mestre em Economia (UFABC) e doutorando em Administração Pública e Governo pela FGV EAESP. Com experiência no mercado financeiro, possui trajetória em análise de dados, macroeconomia, microeconometria e avaliação de políticas públicas. Atualmente atua como consultor temporário do Banco Interamericano de Desenvolvimento (BID).
 
 <div class="mapa-links">
 <a href="http://lattes.cnpq.br/6328582749499772">Lattes</a>
@@ -136,7 +157,7 @@ Engenheiro de Produção (UFRJ) e Mestre em Economia (UFABC), com experiência n
 :::
 :::
 
-[Ver página da equipe →](pesquisadores.qmd){.mapa-link-label}
+[Ver página da equipe →](pesquisadores.qmd){.mapa-link-label} &nbsp; [Ver produção científica →](producao.qmd){.mapa-link-label}
 :::
 :::
 

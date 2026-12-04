@@ -22,7 +22,7 @@ toc: false
     </div>
     <div class="researcher-body">
       <h3 class="researcher-name">Fábio Rocha</h3>
-      <p class="researcher-bio">Economista (UFOP), Mestre em Economia (UFABC) e filósofo (UFOP) com trajetória no setor público e em monitoramento, avaliação e produção de evidências para políticas públicas.</p>
+      <p class="researcher-bio">Economista e filósofo (UFOP), mestre em Economia (UFABC), com pré-doutorado na FGV EESP e curso avançado em Avaliação de Políticas e Programas Sociais, incluindo avaliação de impacto e retorno econômico. Cofundador do Núcleo MAPA, passou pelo Instituto Unibanco, como Analista de Monitoramento e Avaliação, e pelo setor público, onde foi diretor de estudos econômicos. Atua com inferência causal e análise de microdados administrativos para produzir evidências sobre políticas públicas.</p>
       <div class="researcher-links">
         <a href="http://lattes.cnpq.br/1956089489809622">Lattes</a>
         <a href="https://github.com/fabiorochav">GitHub</a>
@@ -38,7 +38,7 @@ toc: false
     </div>
     <div class="researcher-body">
       <h3 class="researcher-name">Caio Sousa</h3>
-      <p class="researcher-bio">Engenheiro de Produção (UFRJ) e Mestre em Economia (UFABC), com experiência no mercado financeiro, possui trajetória em análise de dados, macroeconomia, microeconometria e avaliação de políticas públicas. Atualmente atua como consultor temporário do Banco Interamericano de Desenvolvimento (BID).</p>
+      <p class="researcher-bio">Engenheiro de Produção (UFRJ), Mestre em Economia (UFABC) e doutorando em Administração Pública e Governo pela FGV EAESP. Com experiência no mercado financeiro, possui trajetória em análise de dados, macroeconomia, microeconometria e avaliação de políticas públicas. Atualmente atua como consultor temporário do Banco Interamericano de Desenvolvimento (BID).</p>
       <div class="researcher-links">
         <a href="http://lattes.cnpq.br/6328582749499772">Lattes</a>
         <a href="https://github.com/caiosousareis">GitHub</a>
