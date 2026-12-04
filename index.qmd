@@ -4,12 +4,6 @@ page-layout: custom
 title-block-banner: false
 toc: false
 listing:
-  - id: destaque-home
-    contents: artigos/**/index.qmd
-    template: _destaque.ejs
-    sort: "date desc"
-    fields: [title, date, description, image, categories, destaque]
-    date-format: "D [de] MMMM [de] YYYY"
   - id: artigos-recentes
     contents: artigos/**/index.qmd
     type: grid
@@ -24,9 +18,7 @@ listing:
 
 ::: {.mapa-hero .mapa-section style="border-top:0"}
 ::: {.container}
-::: {.row .align-items-center}
-
-::: {.col-lg-6}
+::: {.mapa-hero-texto}
 <div class="mapa-eyebrow">Núcleo de pesquisa aplicada e consultoria</div>
 
 # Chegamos pela política pública. Hoje, *medimos o que nela funciona.*
@@ -35,14 +27,6 @@ Microeconometria aplicada a políticas públicas e avaliação: diagnósticos e 
 
 <a class="mapa-btn mapa-btn-solid" href="#publicacoes">Ver artigos</a>
 <a class="mapa-btn" href="#pesquisadores">Conhecer a equipe →</a>
-:::
-
-::: {.col-lg-6}
-<!-- Gerado pelo listing `destaque-home` (_destaque.ejs): artigo com `destaque: true` ou, na falta, o mais recente. -->
-::: {#destaque-home}
-:::
-:::
-
 :::
 :::
 :::

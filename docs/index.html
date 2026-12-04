@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-f02e66261d77f6b83188f05240146275.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-eb2a47f2ff4815a023eb3186fcf9187c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,34 +77,6 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <script>
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-destaque-home .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-title','listing-date','listing-description','listing-image','listing-categories','listing-destaque',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
-      
-      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-date","listing-description","listing-categories","listing-author","listing-image","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-execute","listing-lang","listing-resources"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-destaque-home'] = new List('listing-destaque-home', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
     const listingTargetEl = window.document.querySelector('#listing-artigos-recentes .list');
@@ -227,8 +199,7 @@ window.Quarto = {
 
 <div class="mapa-hero mapa-section" style="border-top:0">
 <div class="container">
-<div class="row align-items-center">
-<div class="col-lg-6">
+<div class="mapa-hero-texto">
 <div class="mapa-eyebrow">
 Núcleo de pesquisa aplicada e consultoria
 </div>
@@ -237,23 +208,6 @@ Núcleo de pesquisa aplicada e consultoria
 <p>Microeconometria aplicada a políticas públicas e avaliação: diagnósticos e estudos com microdados para quem formula, implementa e financia políticas públicas.</p>
 <p><a class="mapa-btn mapa-btn-solid" href="#publicacoes">Ver artigos</a> <a class="mapa-btn" href="#pesquisadores">Conhecer a equipe →</a></p>
 </section>
-</div>
-<div class="col-lg-6">
-<!-- Gerado pelo listing `destaque-home` (_destaque.ejs): artigo com `destaque: true` ou, na falta, o mais recente. -->
-<div id="listing-destaque-home" class="quarto-listing quarto-listing-container-custom">
-<a class="mapa-featured" href="./artigos/2026-11-ideb-margem-de-erro/index.html">
-  <div class="mapa-eyebrow mapa-eyebrow-muted">Em destaque</div>
-  <img src="./artigos/2026-11-ideb-margem-de-erro/cover.png" alt="Gráfico principal do artigo: O Ideb da escola subiu. Melhorou mesmo?" loading="eager">
-  
-  <div class="mapa-eyebrow">Ideb · Educação · Saeb</div>
-  
-  <h2>O Ideb da escola subiu. Melhorou mesmo?</h2>
-  <p>O Ideb de cada escola é uma estimativa com margem de erro. Nos resultados de 2025, a maior parte das altas entre 2023 e 2025 cabe dentro dessa margem. Uma ferramenta permite checar, município a município, quais escolas mudaram de fato.</p>
-  <small>15 de novembro de 2026</small>
-</a>
-<div class="listing-no-matching d-none">Sem itens correspondentes</div>
-</div>
-</div>
 </div>
 </div>
 </div>
