@@ -357,3 +357,30 @@ img { max-width: 100%; }
 .ferramenta figure h2 { font-weight: 400; font-size: 1.3rem; line-height: 1.2; margin: 24px 0 4px; border-bottom: 0; }
 .ferramenta figure h3 { font-family: 'Montserrat', sans-serif; font-weight: 500; font-size: 0.7rem; color: $mapa-muted; margin: 0 0 8px; }
 @media (max-width: 991px) { .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+// ---------- Clientes (home e Sobre) ----------
+// Nomes em texto, sem logotipos: mesmo vocabulário de filetes e rótulos em Montserrat.
+.clientes-lista {
+  list-style: none; padding: 0; margin: 16px 0 40px;
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 24px;
+}
+.clientes-lista li {
+  border-top: 1px solid $mapa-rule; padding: 20px 0;
+  font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1rem;
+  letter-spacing: 0.02em; color: $mapa-ink;
+}
+.mapa-section .clientes-lista { margin-bottom: 0; }
+@media (max-width: 767px) { .clientes-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+// ---------- Produção científica ----------
+.evento-foto { margin: 16px 0 40px; max-width: 720px; }
+.evento-foto img { display: block; width: 100%; height: auto; border-radius: 0; }
+.evento-foto figcaption { margin-top: 8px; font-size: 0.9rem; color: $mapa-muted; }
+.producao-lista { border-bottom: 1px solid $mapa-rule; margin-bottom: 24px; }
+.producao-item { border-top: 1px solid $mapa-rule; padding: 24px 0; display: flex; flex-direction: column; gap: 8px; }
+.producao-evento { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; }
+.producao-meta { font-family: 'Montserrat', sans-serif; font-weight: 500; font-size: 0.7rem; color: $mapa-muted; }
+.producao-item h3 { margin: 0; font-size: 1.3rem; font-weight: 400; color: $mapa-ink; }
+.producao-item h3 a { color: $mapa-ink; }
+.producao-autores { margin: 0; color: $mapa-body; }
+.producao-nota { font-size: 0.9rem; color: $mapa-muted; }

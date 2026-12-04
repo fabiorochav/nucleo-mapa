@@ -16,6 +16,8 @@ website:
         text: Sobre
       - href: artigos.qmd
         text: Artigos
+      - href: producao.qmd
+        text: Produção científica
       - href: pesquisadores.qmd
         text: Pesquisadores
       - href: midias.qmd
@@ -25,7 +27,7 @@ website:
         text: Contato
   page-footer:
     left: "© 2026 Núcleo MAPA"
-    center: "[Sobre](sobre.qmd) · [Artigos](artigos.qmd) · [Pesquisadores](pesquisadores.qmd) · [Mídias](midias.qmd)"
+    center: "[Sobre](sobre.qmd) · [Artigos](artigos.qmd) · [Produção científica](producao.qmd) · [Pesquisadores](pesquisadores.qmd) · [Mídias](midias.qmd)"
     right: "[LinkedIn](https://www.linkedin.com/company/nucleo-mapa) · [nucleomapa@nucleomapa.org](mailto:nucleomapa@nucleomapa.org)"
 
 format:

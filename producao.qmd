@@ -1,0 +1,56 @@
+---
+title: "Produção científica"
+subtitle: "Trabalhos apresentados em congressos científicos"
+page-layout: full
+toc: false
+---
+
+```{=html}
+<div class="intro-panel">
+  <h2>Pesquisa aplicada também passa pela revisão dos pares.</h2>
+  <p>Trabalhos dos pesquisadores do Núcleo MAPA aceitos e apresentados em encontros científicos de economia, estudos regionais e políticas públicas.</p>
+</div>
+```
+
+## Em congressos
+
+```{=html}
+<figure class="evento-foto">
+  <img src="assests/eventos/caio-enaber-2026.jpeg" alt="Caio Sousa apresenta o trabalho “Crianças, circuitos de compra e participação dos ultraprocessados no gasto alimentar” no XXIV ENABER, em Porto Alegre" loading="lazy">
+  <figcaption>Caio Sousa apresenta “Crianças, circuitos de compra e participação dos ultraprocessados no gasto alimentar” no XXIV ENABER (PUCRS, Porto Alegre, outubro de 2026).</figcaption>
+</figure>
+
+<div class="producao-lista">
+  <article class="producao-item">
+    <div class="producao-evento">
+      <span class="artigo-cat">ANPEC 2026</span>
+      <span class="producao-meta">54º Encontro Nacional de Economia · Foz do Iguaçu (PR) · dezembro de 2026</span>
+    </div>
+    <h3><a href="https://www.anpec.org.br/encontro/2026/submissao/files_I/i5-cdd88d5bc68553b1b58d4bc716023f47.pdf" target="_blank" rel="noopener">Emendas parlamentares e rigidez orçamentária: evidências sobre a composição do gasto municipal no Brasil</a></h3>
+    <p class="producao-autores">Caio Sousa dos Reis Silva e Ricardo Politi · Área 5, Economia do Setor Público</p>
+    <a class="artigo-link" href="https://www.anpec.org.br/encontro/2026/submissao/files_I/i5-cdd88d5bc68553b1b58d4bc716023f47.pdf" target="_blank" rel="noopener">Ler o artigo (PDF) →</a>
+  </article>
+
+  <article class="producao-item">
+    <div class="producao-evento">
+      <span class="artigo-cat">ENABER 2026</span>
+      <span class="producao-meta">XXIV Encontro Nacional da ABER · PUCRS, Porto Alegre (RS) · outubro de 2026</span>
+    </div>
+    <h3><a href="https://brsa.org.br/wp-content/uploads/Anais/2026/548971.pdf" target="_blank" rel="noopener">Crianças, circuitos de compra e participação dos ultraprocessados no gasto alimentar</a></h3>
+    <p class="producao-autores">Caio Sousa dos Reis Silva e Fábio Rocha · Sessão “Serviços de saúde e desigualdades territoriais”</p>
+    <a class="artigo-link" href="https://brsa.org.br/wp-content/uploads/Anais/2026/548971.pdf" target="_blank" rel="noopener">Ler o artigo (PDF) →</a>
+  </article>
+
+  <article class="producao-item">
+    <div class="producao-evento">
+      <span class="artigo-cat">ENABER 2026</span>
+      <span class="producao-meta">XXIV Encontro Nacional da ABER · PUCRS, Porto Alegre (RS) · outubro de 2026</span>
+    </div>
+    <h3><a href="https://brsa.org.br/wp-content/uploads/Anais/2026/548970.pdf" target="_blank" rel="noopener">Zoneamento orientado ao transporte e atividade econômica formal: evidências dos eixos de transformação urbana de São Paulo</a></h3>
+    <p class="producao-autores">Caio Sousa dos Reis Silva e Fábio Rocha · Sessão “Transportes, acessibilidade e desigualdades socioespaciais”</p>
+    <a class="artigo-link" href="https://brsa.org.br/wp-content/uploads/Anais/2026/548970.pdf" target="_blank" rel="noopener">Ler o artigo (PDF) →</a>
+  </article>
+</div>
+
+<p class="producao-nota">Os artigos da ENABER estão nos <a href="https://brsa.org.br/anais-enaber-2026/" target="_blank" rel="noopener">anais do XXIV ENABER</a>. O trabalho da ANPEC está entre os <a href="https://en.anpec.org.br/index.php#articles" target="_blank" rel="noopener">trabalhos selecionados do 54º Encontro Nacional de Economia</a>.</p>
+```

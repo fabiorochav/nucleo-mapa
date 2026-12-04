@@ -54,6 +54,21 @@ O Núcleo MAPA produz diagnósticos, avaliações e estudos aplicados para organ
 
 ---
 
+## Quem já contou com o MAPA
+
+Organizações que já contaram com o trabalho do Núcleo MAPA.
+
+```{=html}
+<ul class="clientes-lista">
+  <li>Grupo GEN</li>
+  <li>Febraban</li>
+  <li>Afya</li>
+  <li>Childhood Brasil</li>
+</ul>
+```
+
+---
+
 ## Como o MAPA trabalha
 
 ```{=html}
@@ -78,6 +93,7 @@ Para acessar os perfis dos pesquisadores do Núcleo MAPA.
 
 ```{=html}
 <a href="pesquisadores.html" class="btn-mapa">Conhecer a equipe →</a>
+<a href="producao.html" class="btn-mapa btn-mapa-ghost">Produção científica →</a>
 ```
 
 ---
